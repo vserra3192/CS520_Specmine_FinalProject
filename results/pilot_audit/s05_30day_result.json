@@ -1,0 +1,82 @@
+{
+  "ambiguous_public_events": 0,
+  "baseline": "8ad033929ceb7b287a8599c90d29e953fe908052",
+  "coded_by": "Research assistant review, 2026-12-07. These are provisional outcome judgments.",
+  "commit_screen_counts": {
+    "B": 25,
+    "no_candidate": 146,
+    "original_delivery": 7,
+    "predates": 2
+  },
+  "common_study_window_adopted": false,
+  "confirmed_public_corrections": 0,
+  "days": 30,
+  "discussion_counts": {
+    "conversation_comment": 74,
+    "inline_review": 13,
+    "submitted_review": 4
+  },
+  "end_inclusive": "2026-07-09T16:45:49Z",
+  "events": {
+    "A": [],
+    "C": []
+  },
+  "file_url_sha16": "2f60ea1ba1894647",
+  "git_changes": 180,
+  "implementation_blobs": {
+    ".env.example": {
+      "end_blob": "a308afcc400267ef2ddb1db0b7c698e5fe034a1b",
+      "end_path": ".env.example",
+      "equal": true,
+      "start_blob": "a308afcc400267ef2ddb1db0b7c698e5fe034a1b"
+    },
+    "libs/backend/mailing/src/mailing.module.ts": {
+      "end_blob": "909fd50f4ff046c02268475b1dc16ca33533392e",
+      "end_path": "packages/backend-mailing/src/mailing.module.ts",
+      "equal": true,
+      "start_blob": "909fd50f4ff046c02268475b1dc16ca33533392e"
+    },
+    "libs/backend/mailing/src/providers/mail-transport.interface.ts": {
+      "end_blob": "b278479ec64ac6b28aa584d1250cc7c5c1ae3531",
+      "end_path": "packages/backend-mailing/src/providers/mail-transport.interface.ts",
+      "equal": true,
+      "start_blob": "b278479ec64ac6b28aa584d1250cc7c5c1ae3531"
+    },
+    "libs/backend/mailing/src/providers/resend.provider.ts": {
+      "end_blob": "e9d8cba53119d5c3341affc305e411990db89da8",
+      "end_path": "packages/backend-mailing/src/providers/resend.provider.ts",
+      "equal": true,
+      "start_blob": "e9d8cba53119d5c3341affc305e411990db89da8"
+    },
+    "libs/backend/mailing/src/providers/smtp.provider.ts": {
+      "end_blob": "f464e335aca0712909c2c9991a81bf039c8814ff",
+      "end_path": "packages/backend-mailing/src/providers/smtp.provider.ts",
+      "equal": true,
+      "start_blob": "f464e335aca0712909c2c9991a81bf039c8814ff"
+    },
+    "libs/backend/mailing/src/services/mailing/mailing.service.ts": {
+      "end_blob": "9f81969dde5e4a85589b1e5fc9eabf3c2f2675bb",
+      "end_path": "packages/backend-mailing/src/services/mailing/mailing.service.ts",
+      "equal": false,
+      "start_blob": "a861b86851a7d997120df0fae311e4d18934ebb0"
+    },
+    "libs/utils/src/config/configuration.ts": {
+      "end_blob": "7e9029616bce7912b48090f57781cd81b2fdc017",
+      "end_path": "packages/utils/src/config/configuration.ts",
+      "equal": true,
+      "start_blob": "7e9029616bce7912b48090f57781cd81b2fdc017"
+    },
+    "specs/035-multi-provider-mail/spec.md": {
+      "end_blob": "cdd30bb11ba678175158fdfd88dcd05cf7fd4108",
+      "end_path": "specs/035-multi-provider-mail/spec.md",
+      "equal": true,
+      "start_blob": "cdd30bb11ba678175158fdfd88dcd05cf7fd4108"
+    }
+  },
+  "merged_prs": 69,
+  "pr_url": "https://github.com/Badminton-Apps/badman/pull/1001",
+  "review_id": "S05",
+  "rubric_score": null,
+  "scope": "Which publicly integrated changes within 30 days of PR 1001 have evidence of a correction attributable to the original multi-provider mail specification?",
+  "start_exclusive": "2026-06-09T16:45:49Z"
+}

@@ -1,0 +1,26 @@
+{
+  "case": "S05",
+  "source": "Research assistant review, 2026-12-07. These are provisional outcome judgments.",
+  "question": "Which publicly integrated changes within 30 days of PR 1001 have evidence of a correction attributable to the original multi-provider mail specification?",
+  "commit_groups": [
+    {"commits": ["116e6e19f2", "679a90fa8b", "ff29842360", "c16689e8d1"], "class": "B", "reason": "Feature 036 changes workspace scripts, dependency pinning and the package manager. The mail references are in package scripts or dependency resolution metadata.", "source": "https://github.com/Badminton-Apps/badman/pull/1011"},
+    {"commits": ["8e25b2e441", "bf1d95fabc"], "class": "original_delivery", "reason": "The merge carries the Resend declaration into a branch without it. The other parent and the merge result both declare the same ^4.0.0 dependency.", "source": "https://github.com/Badminton-Apps/badman/pull/1001"},
+    {"commits": ["09ae78d5f1"], "class": "B", "reason": "Removing the legacy Angular frontend deletes an old dependency entry in its changelog."},
+    {"commits": ["f72136bd74", "84dafdee72", "909dee131b", "a09744123e", "a838409a33", "2dfea5f4ec"], "class": "B", "reason": "The mail-related changed lines in the lockfile reformat dependency keys during separate updates to other packages or test tooling."},
+    {"commits": ["1c795140a3", "b73652e127", "8e97ae5340", "736dcc39a4"], "class": "original_delivery", "reason": "Release and branch synchronization repeat the original provider entry in changelogs or reconcile lockfile metadata. The changelogs link to the original implementation objects."},
+    {"commits": ["dede237fc1", "8c58ec766d"], "class": "B", "reason": "Merge-resolution lines upgrade Nodemailer or its type definitions. The underlying dependency-maintenance PR was opened in October 2025, months before spec 035.", "source": "https://github.com/Badminton-Apps/badman/pull/736"},
+    {"commits": ["1f30ca3179", "71e4ae4637"], "class": "predates", "reason": "These earlier version bumps appear on side branches in the graph difference. Their commits predate the implementation merge and only bump package versions."},
+    {"commits": ["ef3c457823"], "class": "original_delivery", "reason": "The promotion PR includes the original spec, implementation and merge SHAs alongside separate CP fixes.", "source": "https://github.com/Badminton-Apps/badman/pull/1005/commits"},
+    {"commits": ["ccd299af9c", "55a672c865", "d08362bd72"], "class": "B", "reason": "The encounter-notification work changes recipient selection, click routing and related requirements. Production changes target notification and encounter behavior. Spec 038 records that separate scope.", "source": "https://github.com/Badminton-Apps/badman/commit/d08362bd72b0deb63a31a0b83a97c4d0f5a40037"}
+  ],
+  "item_groups": [
+    {"numbers": [203, 997, 1051, 1055], "class": "no_integration", "reason": "The dependency dashboard, enrollment proposal and dependency PRs have no merge in the window. Later edits to open records do not establish historical behavior."},
+    {"numbers": [998, 1001], "class": "outside_window", "reason": "The CP webhook change predates the transport implementation. PR 1001 is the implementation anchor."},
+    {"numbers": [736, 1049], "class": "B", "reason": "The earlier dependency upgrade and release metadata describe dependency maintenance.", "source": "https://github.com/Badminton-Apps/badman/pull/736"},
+    {"numbers": [1005, 1030, 1035], "class": "original_delivery", "reason": "Promotion or release notes reference the original implementation. PR 1005's commit list includes the exact original commits.", "source": "https://github.com/Badminton-Apps/badman/pull/1005/commits"},
+    {"numbers": [1011, 1021], "class": "B", "reason": "The workspace migration and deployment hook fix address build tooling and the Render deployment task. The reported missing environment variable belongs to that task."},
+    {"numbers": [1054, 1056, 1057, 1058, 1060, 1067, 1069, 1074], "class": "B", "reason": "The issues concern test seed addresses, encounter dates, notification recipients, template content, routing or the notification service in tests. The notification requirements, PR changes and review threads establish those scopes.", "source": "https://github.com/Badminton-Apps/badman/pull/1057"},
+    {"numbers": [1031], "class": "B", "reason": "The discussion mentions author email addresses for a contributor agreement during a Node runtime upgrade."}
+  ],
+  "context_prs_for_review_summaries": [736, 1001, 1005, 1011, 1021, 1030, 1035, 1056, 1057, 1069, 1074]
+}

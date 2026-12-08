@@ -1,0 +1,51 @@
+{
+  "provenance": "Research assistant review of public PR records, Git trees and diffs on 2026-12-07. These are linkage decisions, separate from human rubric ratings.",
+  "cases": [
+    {
+      "review_id": "S05",
+      "file_url_sha16": "2f60ea1ba1894647",
+      "repo_name": "Badminton-Apps/badman",
+      "pr_number": 1001,
+      "pr_url": "https://github.com/Badminton-Apps/badman/pull/1001",
+      "pr_commits_url": "https://api.github.com/repos/Badminton-Apps/badman/pulls/1001/commits",
+      "merge_sha": "f77c9ec8f040b07bb6e6a1e4d48e8a4d9c320307",
+      "merged_at": "2026-06-09T16:45:49Z",
+      "base_branch": "develop",
+      "first_revision": "8ad033929ceb7b287a8599c90d29e953fe908052",
+      "next_revision": "62bfccb34f3645b214712b7d07807e75825ad175",
+      "implementation_path": "libs/backend/mailing/src/providers/resend.provider.ts",
+      "baseline_status": "verified_pre_code",
+      "link_reason": "PR 1001 identifies the SMTP/Resend transport change on the feature branch named in the spec. Its first commit added the spec and a requirements checklist and updated feature metadata. Its direct child introduced the provider, transport abstraction, wiring and tests. The saved reading copy has the same Git blob as the first commit.",
+      "scope_limit": "This establishes order in recorded project history. Unrecorded development is outside the evidence.",
+      "package_only_coverage": "D",
+      "primary_outcome_status": "case_window_measured_pending_common_window",
+      "primary_correction_count": null,
+      "outcome_reason": "The initial package-only screen had incomplete coverage. A separate 30-day public-record audit includes full repository diffs, side branches, merges and GitHub discussions. Its bounded case result is in results/pilot_audit/s05_30day_result.json. Selection of a common study window and team adjudication remain pending.",
+      "history_tip": "e2ea58d3c6b69010a09b9395cb93f9dbfe3240c1",
+      "history_tip_source": "https://api.github.com/repos/Badminton-Apps/badman/commits?sha=develop&until=2026-07-11T23%3A59%3A59Z&per_page=1",
+      "screened_prefixes": ["specs/035-multi-provider-mail/", "libs/backend/mailing/", "packages/backend-mailing/"]
+    },
+    {
+      "review_id": "S13",
+      "file_url_sha16": "805bebf8f75c4932",
+      "repo_name": "kiaquila/dreamboard",
+      "pr_number": 19,
+      "pr_url": "https://github.com/kiaquila/dreamboard/pull/19",
+      "pr_commits_url": "https://api.github.com/repos/kiaquila/dreamboard/pulls/19/commits",
+      "merge_sha": "a0f99810a4d67da4e6cc09d38c938fd0f83ae480",
+      "merged_at": "2026-06-14T21:45:20Z",
+      "base_branch": "main",
+      "first_revision": "e53a8b096f2ba4961b25d6531c072d5364f2eaf7",
+      "next_revision": "85b8872dd71813c207e95278574f8d4633b1d339",
+      "implementation_path": "src/scripts/app.js",
+      "baseline_status": "first_recorded_with_code",
+      "link_reason": "PR 19 describes editor-route restoration and changes its implementation. Its first branch commit added the spec along with the application, boot script and CSS. After an inline review of draft restoration, the next commit added an editor-locking condition to the spec and changed the code. The saved copy matches that later revision.",
+      "review_url": "https://github.com/kiaquila/dreamboard/pull/19#discussion_r3410284813",
+      "review_at": "2026-06-14T21:26:08Z",
+      "scope_limit": "The PR's two branch commits survive independently of the single squash commit in the local per-file history. An earlier independently timestamped specification would be needed for prospective scoring.",
+      "primary_outcome_status": "ineligible_baseline",
+      "primary_correction_count": null,
+      "outcome_reason": "The observed revision occurred inside the implementation PR, before merge. A pre-code baseline for this change has not been established."
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "independent_agreement": {
+    "acceptance_criteria": {
+      "disagreements": [],
+      "exact_agreement": null,
+      "jointly_numeric": 0
+    },
+    "clarity_conciseness": {
+      "disagreements": [],
+      "exact_agreement": null,
+      "jointly_numeric": 0
+    },
+    "references_constraints": {
+      "disagreements": [],
+      "exact_agreement": null,
+      "jointly_numeric": 0
+    },
+    "requirements_scope": {
+      "disagreements": [],
+      "exact_agreement": null,
+      "jointly_numeric": 0
+    },
+    "verification_guidance": {
+      "disagreements": [],
+      "exact_agreement": null,
+      "jointly_numeric": 0
+    }
+  },
+  "worksheets": {
+    "A": {
+      "complete_numeric_totals": {
+        "S01": 3
+      },
+      "filled_score_cells_by_format": {
+        "json": 0,
+        "markdown": 5
+      },
+      "notes_only": [
+        "S02"
+      ],
+      "recorded_dimensions": {
+        "S01": {
+          "acceptance_criteria": {
+            "evidence_by_source": {
+              "markdown": "No testing or acceptence criteria available"
+            },
+            "rubric_version": "0.1",
+            "score": "0"
+          },
+          "clarity_conciseness": {
+            "evidence_by_source": {
+              "markdown": "only one sentence (line 16) describing what the spec is for"
+            },
+            "rubric_version": "0.1",
+            "score": "0"
+          },
+          "references_constraints": {
+            "evidence_by_source": {
+              "markdown": "contains references and documentation that entity could use (lines 30 - 41)"
+            },
+            "rubric_version": "0.1",
+            "score": "2"
+          },
+          "requirements_scope": {
+            "evidence_by_source": {
+              "markdown": "main goal is identifiable but the purpose remains ambiguous"
+            },
+            "rubric_version": "0.1",
+            "score": "1"
+          },
+          "verification_guidance": {
+            "evidence_by_source": {
+              "markdown": "seems to completely rely on related API refrences on how API calls should work"
+            },
+            "rubric_version": "0.1",
+            "score": "0"
+          }
+        }
+      }
+    },
+    "B": {
+      "complete_numeric_totals": {},
+      "filled_score_cells_by_format": {
+        "json": 0,
+        "markdown": 0
+      },
+      "notes_only": [],
+      "recorded_dimensions": {}
+    },
+    "consensus": {
+      "complete_numeric_totals": {},
+      "filled_score_cells_by_format": {
+        "json": 0,
+        "markdown": 0
+      },
+      "notes_only": [],
+      "recorded_dimensions": {}
+    }
+  }
+}
