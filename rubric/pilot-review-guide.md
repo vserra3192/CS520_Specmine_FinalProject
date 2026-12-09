@@ -1,6 +1,6 @@
 # Independent review of the CS 520 pilot
 
-Use the five dimensions in notebook section 8, rubric **v0.1, provisional**. These December 7 calibration notes illustrate the existing anchors. The team freezes v1.0 after independent scoring and reconciliation. The examples below come from specifications outside the 20 candidates. They illustrate individual pieces of evidence and carry no whole-spec grades. [Original rubric and procedure](../example.ipynb) · [Line-numbered candidate packet](../output/rubric_pilot/1a843dcb5c37/reading_packet.md)
+This archived guide records the five dimensions used for the original v0.1 pilot submissions. Rayan approved v1.0 on December 8. [Current rubric](rubric_v1.0.md) These December 7 calibration notes illustrate the existing anchors. The examples below come from specifications outside the 20 candidates. They illustrate individual pieces of evidence and carry no whole-spec grades. [Original rubric and procedure](../example.ipynb) · [Line-numbered candidate packet](../output/rubric_pilot/1a843dcb5c37/reading_packet.md)
 
 ## Scoring anchors and examples
 

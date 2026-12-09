@@ -1,0 +1,29 @@
+{
+  "adjudication_note": "AI assistance on two disputed S05 cells followed prior outcome exposure. Use as a descriptive feasibility case.",
+  "ambiguous_public_events": 0,
+  "baseline": "8ad033929ceb7b287a8599c90d29e953fe908052",
+  "common_study_window_adopted": false,
+  "confirmed_public_corrections": 0,
+  "days": 30,
+  "disputed_dimensions_at_submission": "acceptance_criteria, clarity_conciseness",
+  "end_inclusive": "2026-07-09T16:45:49Z",
+  "file_url_sha16": "2f60ea1ba1894647",
+  "frozen_consensus_score": 8,
+  "frozen_dimensions": {
+    "acceptance_criteria": 1,
+    "clarity_conciseness": 1,
+    "references_constraints": 2,
+    "requirements_scope": 2,
+    "verification_guidance": 2
+  },
+  "frozen_rubric_version": "1.0",
+  "label_A": "good",
+  "label_B": "good",
+  "pr_url": "https://github.com/Badminton-Apps/badman/pull/1001",
+  "review_id": "S05",
+  "start_exclusive": "2026-06-09T16:45:49Z",
+  "submitted_rubric_version": "0.1",
+  "text_sha256": "1aad98bfbd0f8722e49b117eaa371e1b5caa9111ce542b8c0c1247cf62320f73",
+  "total_A": 8,
+  "total_B": 10
+}

@@ -1,5 +1,7 @@
 # CS 520 research progress audit · December 7, 2026
 
+On December 8, Rayan approved all 100 pilot scores and froze rubric v1.0. The grading status below describes the earlier December 7 audit. [Frozen rubric](../rubric/rubric_v1.0.md) · [Approved pilot scores](../annotations/pilot_consensus_v1.0.csv) [Paired review results](pilot-review-results.md) · [Outcome-free reconciliation worksheet](../annotations/pilot_reconciliation_v0.1.md)
+
 **Independent graders should start with the scoring guide and reading packet.** This report contains a prior reviewer's scores and downstream outcomes. [Independent review guide](../rubric/pilot-review-guide.md)
 
 The team has a recoverable 20-specification pilot and one completed single-reviewer grade. This audit verified two implementation links. For S05, the specification demonstrably preceded its code. A 30-day review of public integrations found **zero confirmed specification-related corrections** for that case. **Zero specifications currently have both a frozen, independently reconciled baseline score and a comparable correction count.** Neither RQ1 nor RQ2 has an estimable association yet. [Single-case result](../results/pilot_audit/s05_30day_result.json)
