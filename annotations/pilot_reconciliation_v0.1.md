@@ -20,7 +20,9 @@ On December 8, 2026, Rayan approved the 93 verified transcriptions and authorize
 
 - Disputed-cell adjudicator: Rayan Oukani, December 8, 2026. Victor and Ayman supplied the original ratings.
 - On December 8 Codex compared the score sheet with both original submissions. All 93 matching cells transcribed correctly. There were 18 matches for scope, 19 for acceptance criteria, 18 for clarity, 19 for references and 19 for verification. The 20 source hashes matched the manifest. Each reviewer’s Markdown and JSON agreed on every score and justification. This check found no transcription requiring correction.
-- Victor's account of when he chose or revised scores, any AI role, and prior access to B's scores or outcomes ______________________________
+- Victor's account of when he chose or revised scores, any AI role, and prior access to B's scores or outcomes 
+On December 7th and 8th, 2026, went over all 20 specs. AI used to summarize the structure of some of the specs. Used to summarize the reach of some of the specs. Also used for explaning some termnology. No access to B's scores or outcomes. 
+______________________________
 - Ayman's account of when he chose or revised scores, any AI role, and prior access to A's scores or outcomes ______________________________
 - Frozen v1.0 adopts the existing five anchors and missing-value rules. S15 and S17 apply the existing distinction between defining a task and specifying a measurable acceptance condition. S05 distinguishes a term with two readings from a pass/fail observation. S01, S08 and S11 use the existing criteria for implementation context, test procedure and clarity. All 20 profiles carry forward without anchor-triggered rescoring.
 

@@ -1,0 +1,103 @@
+{
+  "checked_on": "2026-12-09",
+  "source_ledger": "results/pilot_audit/pr_path_evidence.csv",
+  "review_id": "S05",
+  "file_url_sha16": "2f60ea1ba1894647",
+  "repo_name": "Badminton-Apps/badman",
+  "pr_number": 1001,
+  "pr_url": "https://github.com/Badminton-Apps/badman/pull/1001",
+  "merged_at": "2026-06-09T16:45:49Z",
+  "merge_sha": "f77c9ec8f040b07bb6e6a1e4d48e8a4d9c320307",
+  "implementation_link_status": "verified_feature_implementation",
+  "implementation_reason": "Inspected the PR-head diff: mailing.module.ts selects SMTP or Resend via MAIL_PROVIDER; new IMailTransport and both providers implement the transport boundary; MailingService delegates compiled HTML to the injected transport. This links the feature to this PR; it is not a claim that every requirement passed.",
+  "implementation_revision": "62bfccb34f3645b214712b7d07807e75825ad175",
+  "implementation_revision_url": "https://github.com/Badminton-Apps/badman/commit/62bfccb34f3645b214712b7d07807e75825ad175",
+  "pre_code_spec_revision": "8ad033929ceb7b287a8599c90d29e953fe908052",
+  "pre_code_spec_path": "specs/035-multi-provider-mail/spec.md",
+  "pre_code_spec_url": "https://github.com/Badminton-Apps/badman/blob/8ad033929ceb7b287a8599c90d29e953fe908052/specs/035-multi-provider-mail/spec.md",
+  "pre_code_committed_at": "2026-06-09T14:10:03Z",
+  "implementation_committed_at": "2026-06-09T14:41:55Z",
+  "baseline_status": "verified_pre_code",
+  "baseline_changed_paths": [
+    ".specify/feature.json",
+    "specs/035-multi-provider-mail/checklists/requirements.md",
+    "specs/035-multi-provider-mail/spec.md"
+  ],
+  "chronology_evidence": "The spec is absent from the baseline parent. The baseline changes only spec, checklist and feature metadata. Its direct child is the fetched PR head and introduces provider code; that child is an ancestor of the recorded merge.",
+  "pre_code_git_blob": "cdd30bb11ba678175158fdfd88dcd05cf7fd4108",
+  "pre_code_sha256": "1aad98bfbd0f8722e49b117eaa371e1b5caa9111ce542b8c0c1247cf62320f73",
+  "scored_copy": "output/rubric_pilot/1a843dcb5c37/S05.md",
+  "scored_copy_sha256": "1aad98bfbd0f8722e49b117eaa371e1b5caa9111ce542b8c0c1247cf62320f73",
+  "matches_scored_text": true,
+  "comparison_method": "Exact byte equality; SHA-256 and Git blob recorded. Reading-packet S05 text also checked against the scored copy.",
+  "changed_text_rescoring_required": false,
+  "blinded_baseline_status": "fresh_unexposed_reviewer_required",
+  "scoring_action": "No different text needs scoring. Existing S05 scoring followed prior outcome exposure, already noted in reviewer_A.md; obtain a fresh review of this exact baseline from a reviewer who has not seen the outcome before treating it as blinded.",
+  "if_text_differs_protocol": "Freeze and separately identify the pre-code text, mark scoring pending, and give only that text and the rubric to an unexposed grader. Lock the grade before revealing outcome evidence.",
+  "scope_limit": "Recorded Git chronology only; uncommitted or otherwise unrecorded earlier development cannot be established.",
+  "additional_leads_screened": [
+    {
+      "review_id": "S07",
+      "pr_number": 25,
+      "first_spec_revision": "72e1d1a03f7fe18a2442b6244afbcc951c877ca4",
+      "first_changed_paths": [
+        "package-lock.json",
+        "package.json",
+        "specs/015-source-button-visibility/plan.md",
+        "specs/015-source-button-visibility/spec.md",
+        "specs/015-source-button-visibility/state.json",
+        "specs/015-source-button-visibility/tasks.md",
+        "src/features/specs/specCommands.ts",
+        "src/features/specs/specExplorerProvider.ts",
+        "webview/styles/spec-viewer/_footer.css"
+      ],
+      "baseline_status": "first_recorded_with_code",
+      "pre_code_spec_revision": null,
+      "reason": "The spec is absent in the immediate parent and introduced together with implementation files; no pre-code baseline established by this check."
+    },
+    {
+      "review_id": "S11",
+      "pr_number": 29,
+      "first_spec_revision": "5734da651f3c3b4d27e0674171e0c5b0f89f3c99",
+      "first_changed_paths": [
+        "specs/020-multi-statement-scan/checklists/requirements.md",
+        "specs/020-multi-statement-scan/plan.md",
+        "specs/020-multi-statement-scan/quickstart.md",
+        "specs/020-multi-statement-scan/research.md",
+        "specs/020-multi-statement-scan/spec.md",
+        "specs/020-multi-statement-scan/tasks.md",
+        "src/catalog/mssql_transaction.cpp",
+        "src/connection/mssql_connection_provider.cpp",
+        "src/include/tds/tds_connection.hpp",
+        "src/query/mssql_result_stream.cpp",
+        "src/tds/tds_connection.cpp"
+      ],
+      "baseline_status": "first_recorded_with_code",
+      "pre_code_spec_revision": null,
+      "reason": "The spec is absent in the immediate parent and introduced together with implementation files; no pre-code baseline established by this check."
+    },
+    {
+      "review_id": "S15",
+      "pr_number": 265,
+      "first_spec_revision": "da69d9af7c253d265a98f46f699467e66ab1ccfa",
+      "first_changed_paths": [
+        "docs/screenshots/CAPTURE.md",
+        "package.json",
+        "specs/152-ui-cleanup-sidebar-createspec/.spec-context.json",
+        "specs/152-ui-cleanup-sidebar-createspec/checklists/requirements.md",
+        "specs/152-ui-cleanup-sidebar-createspec/plan.md",
+        "specs/152-ui-cleanup-sidebar-createspec/spec.md",
+        "specs/152-ui-cleanup-sidebar-createspec/tasks.md",
+        "src/features/spec-editor/specEditorProvider.ts",
+        "src/features/spec-editor/types.ts",
+        "webview/src/spec-editor/CreateSpecMock.tsx",
+        "webview/src/spec-editor/index.ts",
+        "webview/src/spec-editor/types.ts",
+        "webview/styles/spec-editor.css"
+      ],
+      "baseline_status": "first_recorded_with_code",
+      "pre_code_spec_revision": null,
+      "reason": "The spec is absent in the immediate parent and introduced together with implementation files; no pre-code baseline established by this check."
+    }
+  ]
+}
