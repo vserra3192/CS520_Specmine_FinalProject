@@ -1,0 +1,290 @@
+{
+  "review_id": "S17",
+  "checked_on": "2026-12-10",
+  "repo_name": "smart-mcp-proxy/mcpproxy-go",
+  "source_ledger": "results/pilot_audit/pr_path_evidence.csv",
+  "decision": "excluded_from_full_scored_scope_outcome_analysis",
+  "reason": "Dashboard UI delivery is verified, but a full implementation anchor for the scored scope is not established: per-tool statistics remain cumulative on the ordinary aggregate path and timeline filtering does not satisfy FR-001/FR-004/FR-008. Do not treat a prerequisite merge, or partial dashboard delivery, as full implementation.",
+  "main_tip": "3e799e9dce0cd75d7f959ba1b80bde26fdb8814e",
+  "main_tip_committed_at": "2026-12-10T09:40:38+02:00",
+  "pre_code_spec_revision": "390f019236540235158aaa815a973947bf949858",
+  "pre_code_spec_path": "specs/069-observability-usage-graphs/spec.md",
+  "pre_code_spec_url": "https://github.com/smart-mcp-proxy/mcpproxy-go/blob/390f019236540235158aaa815a973947bf949858/specs/069-observability-usage-graphs/spec.md",
+  "pre_code_committed_at": "2026-05-31T16:56:44+03:00",
+  "baseline_changed_paths": [
+    "specs/069-observability-usage-graphs/checklists/requirements.md",
+    "specs/069-observability-usage-graphs/spec.md"
+  ],
+  "baseline_git_blob": "68e25daa23d1575dd44433bc9c41f3248a514b84",
+  "baseline_sha256": "4d415cba5469139a3df4a21832f28b60ec6ddf1479215357a9c2739dd27a6a52",
+  "scored_copy": "output/rubric_pilot/1a843dcb5c37/S17.md",
+  "matches_scored_text": true,
+  "changed_text_rescoring_required": false,
+  "delivery_chain": [
+    {
+      "pr_number": 553,
+      "pr_url": "https://github.com/smart-mcp-proxy/mcpproxy-go/pull/553",
+      "title": "feat(069-A1): byte capture on ActivityRecord (pre-truncation RequestBytes/ResponseBytes)",
+      "base_branch": "main",
+      "merged_at": "2026-06-01T08:48:12Z",
+      "merge_sha": "a5b5efce956128264380cb50dac46f3b0c61f940",
+      "scope": "Byte capture only; prerequisite, not dashboard delivery.",
+      "merge_on_pinned_main": true,
+      "changed_paths": [
+        "internal/runtime/activity_service.go",
+        "internal/runtime/activity_service_test.go",
+        "internal/runtime/event_bus.go",
+        "internal/server/mcp.go",
+        "internal/server/mcp_routing.go",
+        "internal/server/mcp_test.go",
+        "internal/storage/activity.go",
+        "internal/storage/activity_models.go",
+        "internal/storage/activity_test.go",
+        "specs/069-observability-usage-graphs/checklists/requirements.md",
+        "specs/069-observability-usage-graphs/contracts/usage-endpoint.md",
+        "specs/069-observability-usage-graphs/data-model.md",
+        "specs/069-observability-usage-graphs/plan.md",
+        "specs/069-observability-usage-graphs/quickstart.md",
+        "specs/069-observability-usage-graphs/research.md",
+        "specs/069-observability-usage-graphs/spec.md",
+        "specs/069-observability-usage-graphs/tasks.md"
+      ]
+    },
+    {
+      "pr_number": 560,
+      "pr_url": "https://github.com/smart-mcp-proxy/mcpproxy-go/pull/560",
+      "title": "feat(069-A2): actor-owned usage aggregate + persistence",
+      "base_branch": "main",
+      "merged_at": "2026-06-01T14:22:10Z",
+      "merge_sha": "bf710288e2e8862a1c9844e6f5a546e3ae5bfdde",
+      "scope": "Actor-owned usage aggregate, snapshot persistence and cold-start rebuild.",
+      "merge_on_pinned_main": true,
+      "changed_paths": [
+        "docs/configuration.md",
+        "internal/config/config.go",
+        "internal/config/observability_test.go",
+        "internal/runtime/activity_service.go",
+        "internal/runtime/apply_config_restart_test.go",
+        "internal/runtime/config_hotreload.go",
+        "internal/runtime/config_hotreload_test.go",
+        "internal/runtime/runtime.go",
+        "internal/runtime/usage_aggregate.go",
+        "internal/runtime/usage_aggregate_test.go",
+        "internal/runtime/usage_service.go",
+        "internal/runtime/usage_service_test.go",
+        "internal/storage/activity_stats.go",
+        "internal/storage/activity_stats_test.go",
+        "internal/storage/bbolt.go",
+        "oas/docs.go",
+        "oas/swagger.yaml",
+        "specs/069-observability-usage-graphs/contracts/usage-endpoint.md",
+        "specs/069-observability-usage-graphs/data-model.md",
+        "specs/069-observability-usage-graphs/research.md",
+        "specs/069-observability-usage-graphs/tasks.md"
+      ]
+    },
+    {
+      "pr_number": 565,
+      "pr_url": "https://github.com/smart-mcp-proxy/mcpproxy-go/pull/565",
+      "title": "feat(069-A3): GET /api/v1/activity/usage endpoint",
+      "base_branch": "main",
+      "merged_at": "2026-06-02T02:42:32Z",
+      "merge_sha": "33bb6e3950fda14191661e6da07e03db9bd3be12",
+      "scope": "Usage API, cache and filters; explicitly defers exact per-tool windowed counts and uses a global unfiltered timeline.",
+      "merge_on_pinned_main": true,
+      "changed_paths": [
+        "internal/contracts/types.go",
+        "internal/httpapi/activity.go",
+        "internal/httpapi/activity_usage_test.go",
+        "internal/httpapi/contracts_test.go",
+        "internal/httpapi/security_test.go",
+        "internal/httpapi/server.go",
+        "internal/runtime/runtime.go",
+        "internal/server/server.go",
+        "oas/docs.go",
+        "oas/swagger.yaml",
+        "specs/069-observability-usage-graphs/tasks.md"
+      ]
+    },
+    {
+      "pr_number": 570,
+      "pr_url": "https://github.com/smart-mcp-proxy/mcpproxy-go/pull/570",
+      "title": "feat(069-B1): Dashboard Overview↔Usage switcher + usage API client",
+      "base_branch": "main",
+      "merged_at": "2026-06-02T06:44:28Z",
+      "merge_sha": "c2f1f9da490e90dcecff0746947e60e3912409b9",
+      "scope": "Dashboard switcher, API client and inline baseline usage panel; rich charts deferred to B2.",
+      "merge_on_pinned_main": true,
+      "changed_paths": [
+        "frontend/src/services/api.ts",
+        "frontend/src/types/api.ts",
+        "frontend/src/views/Dashboard.vue",
+        "frontend/tests/unit/activity-usage.spec.ts",
+        "frontend/tests/unit/dashboard-usage-switcher.spec.ts",
+        "specs/069-observability-usage-graphs/tasks.md"
+      ]
+    },
+    {
+      "pr_number": 571,
+      "pr_url": "https://github.com/smart-mcp-proxy/mcpproxy-go/pull/571",
+      "title": "feat(069-B2): usage charts + Usage.vue + Dashboard switcher",
+      "base_branch": "main",
+      "merged_at": "2026-06-02T07:06:47Z",
+      "merge_sha": "37d203b6343e10bda25a84de149bd8a7911f2374",
+      "scope": "Four chart components, Usage.vue, latency display, tokens-saved headline and lazy Dashboard switcher integration.",
+      "merge_on_pinned_main": true,
+      "changed_paths": [
+        "frontend/src/components/usage/CallHistogram.vue",
+        "frontend/src/components/usage/ErrorRateChart.vue",
+        "frontend/src/components/usage/ResponseSizeRanking.vue",
+        "frontend/src/components/usage/Timeline.vue",
+        "frontend/src/services/api.ts",
+        "frontend/src/types/api.ts",
+        "frontend/src/utils/usageFormat.ts",
+        "frontend/src/views/Dashboard.vue",
+        "frontend/src/views/Usage.vue"
+      ]
+    }
+  ],
+  "dashboard_ui_delivery": {
+    "pr_number": 571,
+    "merge_sha": "37d203b6343e10bda25a84de149bd8a7911f2374",
+    "merged_at": "2026-06-02T07:06:47Z",
+    "scope": "Dashboard UI milestone, not a verified full-scope anchor."
+  },
+  "requirement_findings": [
+    {
+      "requirements": [
+        "FR-002",
+        "FR-003",
+        "FR-006",
+        "FR-007",
+        "FR-009"
+      ],
+      "status": "implementation_present_at_571",
+      "evidence": "Usage.vue renders CallHistogram, ResponseSizeRanking, ErrorRateChart and Timeline; window controls, headline and empty states are present. Dashboard.vue keeps Overview mounted and lazily loads Usage. This is code inspection, not independently executed acceptance tests."
+    },
+    {
+      "requirements": [
+        "FR-001",
+        "FR-004",
+        "SC-006"
+      ],
+      "status": "material_scope_gap",
+      "evidence": "At #571, buildUsageResponse filters tools by LastUsed, then copies cumulative calls/bytes/latency; changing window does not recalculate per-tool metrics. The API contract explicitly defers exact windowed counts. The same ordinary-path logic remains at the candidate 30-day cutoff and pinned current main."
+    },
+    {
+      "requirements": [
+        "FR-008",
+        "US3 acceptance scenario 2",
+        "SC-003"
+      ],
+      "status": "material_scope_gap",
+      "evidence": "At #571, timeline buckets are global and trimmed only by time; tool/server/status do not filter the timeline. Status is only a tool-membership test on cumulative statistics. Usage.vue supplies status/sort/window but has no server/tool controls at this milestone."
+    },
+    {
+      "requirements": [
+        "FR-011"
+      ],
+      "status": "verification_evidence_limited",
+      "evidence": "PR #571 reports a local Playwright run but says its report/screenshots were not committed. PR #576 repairs the prior switcher unit tests after integration. Upstream test claims were not independently rerun."
+    }
+  ],
+  "later_history_check": {
+    "paths": [
+      "internal/httpapi/activity.go",
+      "internal/runtime/usage_aggregate.go",
+      "frontend/src/views/Usage.vue"
+    ],
+    "history": [
+      "603e56de1d72d8a1b4976a0910931685a8b5f4b5 2026-12-06T22:21:36+02:00 fix(activity): list refused attempts in the default Tool calls view (#2179)",
+      "202e468306c3c50b63b1b020a5f9d5fd25317e92 2026-12-03T18:40:45Z fix(activity): find REST tool calls by their X-Request-Id (#2126)",
+      "d384bd8a0e53d3ab64c98b27b62315205bcf09a4 2026-12-02T19:14:20+02:00 fix(activity): show a duration for tool calls under 1 ms (#2123)",
+      "83d872bb0e960a947112bdd7666f0932adacaef1 2026-11-29T16:15:41Z fix(activity): planned disconnects are not errors; invalid arguments are not policy blocks (#2107)",
+      "af536be6f8804baf5f21085fa49982384872816d 2026-11-29T10:46:14Z feat(resources): aggregate and read upstream MCP resources (Spec 139 PR-1) (#2104)",
+      "b46cc02eb4f2590f95527a0dd49dc67dacbf9a85 2026-11-26T05:35:39Z feat(web): design tokens, status pill and shell (spec 134 PR 1) (#2049)",
+      "8a871e06750f7edbd525ef7f7ca8b86834a0b867 2026-11-25T00:13:00Z feat(upstream): forward elicitation, sampling and roots to the calling client (#1977)",
+      "c1fd9d14d0707d0ce6aef8b4a8136072d9aa1c69 2026-11-19T05:14:49+02:00 feat(activity): work sessions and the failure timeline (Spec 124 PR-1) (#1918)",
+      "40159f71a9d6e5d5d209c3b0a1339aa8dd6d3715 2026-11-17T09:02:31Z feat(skills): hold, scan, approve and block upstream skills (spec 125, PR-2) (#1923)",
+      "a8adffc4d97c829c26154ee610cc01e6e6b18afe 2026-10-29T12:02:21+02:00 fix(clients): credit mcp-remote-bridged Claude Desktop and codex-mcp-client sessions (#1799)",
+      "206cb0942e5939dd2e6773d95c9093ae8ee710c5 2026-10-26T13:40:23+02:00 fix(usage): use nearest-rank for latency percentiles (#1764)",
+      "2605d2852384bd2474cedf101a5815b46326ed8e 2026-10-22T15:33:08Z fix(storage): make StreamActivities cancel-safe at the source (#1737)",
+      "fa4a8a4cc09da1927eff7829d8919e437e129b9d 2026-10-07T12:03:43Z feat(activity): classify tool-call failures with error_class and fault_domain (Spec 113-c) (#1502)",
+      "9bff2f32dc3bfdaf384fa4e348233440f98df1cd 2026-10-01T12:54:44Z feat(web): profile scope on Tools, Activity, Sessions and Usage (Spec 108-j) (#1448)",
+      "d463668358e20a2ba18adb2a49af673e377ccdf3 2026-09-30T16:22:02Z feat(profiles): scope attribution and profile/client/token filters (Spec 108-e) (#1436)",
+      "748e6eded8ae2bc4aab7cdb98486f6d3fcd5e202 2026-09-30T13:25:48Z feat(connect): per-client credentials, bindings service and connect guard (Spec 108-c2) (#1430)",
+      "4807b2182ec0a546bb0801a526be742c0a3f97e3 2026-09-30T06:33:12+03:00 feat(clients): add unified clients hub (#1414)",
+      "59282da731035dd4da7e4fa29f5dbf5cf8de3cad 2026-09-28T07:20:53Z feat(web,macos): one server-card status line + primary action (Spec 109-e) (#1381)",
+      "fad8c67916156fa7ed30a8ec2a629b6828437ffa 2026-09-26T17:22:29Z feat(ui): activity scope filters, views and deep links (Spec 109-k) (#1385)",
+      "f02a531306eb90f3901c8ed781083e7ffce893ea 2026-09-24T07:53:38+03:00 refactor(httpapi): type the controller seams and fail closed without a config (#1346)",
+      "61001b01ba2c84869bd6a99fa0668fdb5897f7b0 2026-09-24T07:04:43+03:00 fix(activity): expose caller identity so the Auth Type / Agent filters work (#1355)",
+      "14801eb057b036ee526124fdf078c18d3a8b9b6b 2026-09-18T17:45:16+03:00 feat(scope): IdP-group server grants, one entitlement predicate, tenant session on core REST and Web UI (Spec 107 PR-C) (#1293)",
+      "be14800b8af7f356a88c6195e8726314c7f9fba2 2026-09-02T15:01:26+03:00 fix(security): gate the REST and SSE doors on caller identity and token scope (#1182)",
+      "6af893ab6f15facf3a720a0b786033a26f46dbb2 2026-09-01T18:38:43+03:00 feat(bench): measure code execution's response-side saving (#1160)",
+      "607a80eb7f0f786a2fb71c871efde7e40b28a8a0 2026-09-01T05:39:55+03:00 fix(server): record redacted mutation payloads and target server in the activity log (#1149)",
+      "3d076c385c9b369e970626b8b352b41835ee6111 2026-08-31T18:35:48+03:00 feat(bench): spec 103 MVP — replay cost recomputation over real recorded workloads (#1141)",
+      "cb97dd1cd223486e1966413edb3bcd0e3717271e 2026-08-29T20:17:18+03:00 feat(079): \"N releases / M weeks behind\" upgrade delta (#1081), and finish the ux-audit sweep (#1085)",
+      "f3c002a74d80f198ecc5f1ed402516169bad30d9 2026-08-25T18:07:19Z fix(webui): make the Activity and Usage numbers say what they mean (#1052)",
+      "1ce385c92badefc5ba119718bb51c0097e888e46 2026-08-25T17:24:24Z fix(ui): mask flagged secrets server-side, skeleton Security tiles, fold /search into Tools (#1051)",
+      "48892c05064de3c509e41e70e27b32de6b5ca584 2026-08-25T11:04:00Z feat(webui): make the analytics dashboard the default landing page (#1044)",
+      "568a296e3b8d90f5b1d278fcb38c27f63425394f 2026-08-25T11:03:43Z fix(activity): count calls once, so Activity and Usage agree (#1048)",
+      "770b58eaba9d932641b22d08f6a474634af3e756 2026-08-22T11:11:54+03:00 fix(tray): slim the menu + represent code_execution by its sub-calls (#1023)",
+      "3bfc1b1e6a79e5b76012ecfdcd69008c4c72fd33 2026-08-21T20:21:06+03:00 fix(activity): histogram≙log parity, status-aware grouping, code-exec sub-call transparency (#1016)",
+      "4a9f88d6a291e2b602ffe0d3138681764de0e0ab 2026-08-19T12:31:38+03:00 feat(prompts): security-hardening for upstream prompt aggregation (F2/F10/F12) (#1005)",
+      "f3748106ec66e50cd353e78a67a6d1d98a0b1b9b 2026-08-15T21:21:24Z feat(preflight): required-tools preflight — deterministic availability check with reason taxonomy (spec 098) (#996)",
+      "3d8bbe724331c8c35b18a958924adf061466ae6d 2026-08-08T13:48:37Z feat(upstream): request queueing + per-upstream concurrency limits (spec 093) (#959)",
+      "b1d1bf6df73c230a356f100dbc333fe4da272ce2 2026-08-01T03:43:17Z feat(tray): glance v2 — grouped calls, intent reasons, failure-only marks, idle clients (spec 090) (#940)",
+      "282d25137d65b5b8bedc0405f2b8607b3e4c8330 2026-07-30T07:41:26Z feat(tray): glance section — recent calls, connected clients, 24h histogram (#930)",
+      "590c293f70d0cc8b726e83ebbf0ea04f89a92a84 2026-07-12T09:39:27+03:00 feat(082): work sessions — make \"session\" mean the user's work, not the connection (#840)",
+      "37d203b6343e10bda25a84de149bd8a7911f2374 2026-06-02T10:06:46+03:00 feat(069-B2): usage charts + Usage.vue + Dashboard switcher (#571)",
+      "33bb6e3950fda14191661e6da07e03db9bd3be12 2026-06-02T05:42:32+03:00 feat(069-A3): GET /api/v1/activity/usage endpoint (#565)",
+      "bf710288e2e8862a1c9844e6f5a546e3ae5bfdde 2026-06-01T17:22:10+03:00 feat(069-A2): actor-owned usage aggregate + persistence (#560)",
+      "3df29a1c3d5207927f2f409f0abb91fbd4cf935e 2026-03-28T16:18:39+02:00 fix: resolve API deadlocks, export pagination, annotation filtering",
+      "522a9e9edd4d9f7cfab8fd4ccfef7619bbfef566 2026-03-06T18:19:48+02:00 feat(auth): scoped agent tokens for autonomous AI agents [#028] (#319)",
+      "dfe3cbbbe6c240198fb62ba8099dcebdfea53043 2026-02-01T12:25:08+02:00 feat(security): add sensitive data detection for tool calls (Spec 026) (#289)",
+      "50e5bb87726c5e7b015a0f39c90300e92487416a 2026-01-14T18:53:45+02:00 fix: use canonical module path for go install support (#259)",
+      "29fcf5fe1909cf4499ef4c8c939ec7d7bdd914f0 2026-01-14T15:30:46+02:00 feat(activity): expand activity log with new event types (Spec 024) (#254)",
+      "b6e325359313fbe40bec319520bd42a657693dd1 2026-01-09T09:03:00+02:00 feat(api): add request ID tracking for end-to-end tracing (#021) (#237)",
+      "5cbdb63db133bcd58af8fcde13ac9d6b4d9ef3fd 2025-12-29T13:42:19+02:00 feat: implement Intent Declaration with Tool Split (Spec 018) (#225)",
+      "9bca68766e561e74a2baa64af66f46b2747490ae 2025-12-28T18:33:16+02:00 fix: log CLI tool calls with source indicator (#224)",
+      "87cc79c3f8e3d4b5966e70f04c1609ed6c2446d5 2025-12-28T16:56:34+02:00 fix: resolve activity CLI bugs from QA report (#223)",
+      "4c420973498c4c8b47a0c5acf89878bc9376e146 2025-12-27T14:55:40+02:00 feat: implement Activity Log Backend (Spec 016) (#220)"
+    ],
+    "persistent_expression_history": [
+      "33bb6e3950fda14191661e6da07e03db9bd3be12 2026-06-02T05:42:32+03:00 feat(069-A3): GET /api/v1/activity/usage endpoint (#565)"
+    ],
+    "qualification": "Later profile/client/token-scoped queries can rebuild window-bounded aggregates, but this does not repair the normal unfiltered aggregate path. No full-scope date verified by this audit; not a claim that no dashboard was shipped."
+  },
+  "followup": {
+    "status": "not_opened_as_eligible_full_scope_window",
+    "start_exclusive": null,
+    "end_inclusive": null,
+    "confirmed_public_corrections": null,
+    "ambiguous_public_events": null,
+    "candidate_ui_only_interval": {
+      "start_exclusive": "2026-06-02T07:06:47Z",
+      "end_inclusive": "2026-07-02T07:06:47Z",
+      "cutoff_tip": "204b4bc54a488c571196a87807182d40b7004f45",
+      "eligible": false,
+      "reason": "30 days after the verified UI milestone only; not used for a comparable scored-scope correction count."
+    },
+    "inspected_related_event": {
+      "pr_number": 576,
+      "pr_url": "https://github.com/smart-mcp-proxy/mcpproxy-go/pull/576",
+      "title": "fix(069-B2): green dashboard-usage-switcher unit tests (MCP-900)",
+      "base_branch": "main",
+      "merged_at": "2026-06-03T02:04:11Z",
+      "merge_sha": "fa8efc50c2427225d5a3749c8c58b432b33f9cdf",
+      "scope": "Post-chart integration repair to Dashboard wrapper and switcher test mounting; no demonstrated specification defect attribution.",
+      "merge_on_pinned_main": true,
+      "changed_paths": [
+        "frontend/src/views/Dashboard.vue",
+        "frontend/tests/unit/dashboard-usage-switcher.spec.ts"
+      ],
+      "assessment": "Implementation/test integration repair; not evidence by itself of a correction caused by specification quality. No A/B/C outcome count assigned."
+    },
+    "coverage_limit": "No exhaustive follow-up issue/PR/comment search or outcome adjudication was performed after rejecting the full-scope anchor. Null is missing/not applicable here, never zero."
+  },
+  "method": "Fetched complete public main history and PR 553 head into a bare repository. Checked PR metadata via public GitHub API, main ancestry, pre-code text bytes, delivery diffs and immutable source at UI merge, 30-day candidate cutoff and pinned main. No upstream code executed. No scores changed.",
+  "reentry_condition": "Establish a main integration that covers the scored scope, or prospectively document a narrower study unit and independently score its pre-code specification before revealing outcome evidence. Preserve original S17 scores and this exclusion."
+}
