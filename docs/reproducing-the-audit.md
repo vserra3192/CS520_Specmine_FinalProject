@@ -47,6 +47,33 @@ To refresh the public observations, use the following command with a new cache. 
 
 ## Output index
 
+### Recheck the December 10 S02 handoff
+
+From the project root, use a temporary bare repository. The three pinned revisions identify the feature PR head, its integration into main and the cutoff tip. The first comparison checks the original baseline against the local scored copy byte for byte.
+
+~~~sh
+s02_cache=$(mktemp -d)
+git init --bare "$s02_cache/case.git"
+s02_git="$s02_cache/case.git"
+s02_base=a13e95724be38fa755bec57053f2d2f7763ecd20
+s02_impl=58676abee55f6b570fb6a1822216b0e0cb49b061
+s02_head=5a03b643cab43b6c4034617952f58e0422416413
+s02_merge=0dde06c18131725a2a569e83936fc549a641a9ba
+s02_tip=bbf39fb043b47c74c3f81bb6ebd03a1420bb7cf3
+git -C "$s02_git" fetch --no-tags --filter=blob:none --shallow-since=2026-04-21T00:00:00Z https://github.com/zhukunpenglinyutong/desktop-cc-gui.git "$s02_head" "$s02_merge" "$s02_tip"
+git -C "$s02_git" show "$s02_base:openspec/changes/fix-claude-windows-streaming-visibility-stall/specs/conversation-stream-latency-diagnostics/spec.md" > "$s02_cache/baseline.md"
+cmp "$s02_cache/baseline.md" output/rubric_pilot/1a843dcb5c37/S02.md
+git -C "$s02_git" merge-base --is-ancestor "$s02_base" "$s02_impl"
+git -C "$s02_git" merge-base --is-ancestor "$s02_impl" "$s02_head"
+git -C "$s02_git" merge-base --is-ancestor "$s02_merge" "$s02_tip"
+git -C "$s02_git" rev-list --count "$s02_merge..$s02_tip"
+git -C "$s02_git" log --reverse --full-history --no-merges --no-renames --format='%H %cI %s' "$s02_merge..$s02_tip" -- src/features/threads/utils/streamLatencyDiagnostics.ts src/features/threads/utils/streamLatencyDiagnostics.test.ts
+~~~
+
+The range count is 987. The final command reproduces the eight review entries in Git traversal order. The baseline register records the branch choice and the pending outcome. [Baseline register](../results/pilot_audit/s02_baseline_check.json) · [Review queue](../results/pilot_audit/s02_path_review_queue.csv)
+
+### December 7 audit files
+
 | Artifact | Unit and interpretation |
 |---|---|
 | [Inventory](../results/pilot_audit/inventory.json) | One physical schema, row count and file hash per Parquet table. Contains JSONL checks, capture ranges and pilot coverage counts. |

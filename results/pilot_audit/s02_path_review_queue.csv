@@ -1,0 +1,9 @@
+commit_sha,committed_at,subject,url,classification,reason
+f4cb97b67a254248b8a0e68c2d5f0d4dafcee9dd,2026-05-04T11:08:00+08:00,fix(messages): 改善 Codex 流式渲染收敛,https://github.com/zhukunpenglinyutong/desktop-cc-gui/commit/f4cb97b67a254248b8a0e68c2d5f0d4dafcee9dd,,
+1b1a4c0fee2a29ddb95ffb720254a300e0a928a4,2026-05-04T12:36:34+08:00,feat(threads): 完善 Claude 和 Gemini 通用幕布组装,https://github.com/zhukunpenglinyutong/desktop-cc-gui/commit/1b1a4c0fee2a29ddb95ffb720254a300e0a928a4,,
+bb58e69ce3e51bfbfb3bed85493edb8a774637cd,2026-05-04T13:54:29+08:00,feat(threads): 优化实时对话客户端性能,https://github.com/zhukunpenglinyutong/desktop-cc-gui/commit/bb58e69ce3e51bfbfb3bed85493edb8a774637cd,,
+c90f51832fab26e8dc2916038318b5bc4ab5d832,2026-05-04T16:37:51+08:00,fix(messages): 优化 Codex 实时幕布收敛,https://github.com/zhukunpenglinyutong/desktop-cc-gui/commit/c90f51832fab26e8dc2916038318b5bc4ab5d832,,
+e38730270bad8d4bfc0a70c34f05171e16b26e7f,2026-05-05T15:22:44+08:00,fix(messages): 修复流式幕布长文输出卡顿,https://github.com/zhukunpenglinyutong/desktop-cc-gui/commit/e38730270bad8d4bfc0a70c34f05171e16b26e7f,,
+c552adb567cfcbf657b6e50a1e031828370bfd80,2026-05-15T16:25:03+08:00,fix(claude): 增强流式首包延迟诊断,https://github.com/zhukunpenglinyutong/desktop-cc-gui/commit/c552adb567cfcbf657b6e50a1e031828370bfd80,,
+e4aadd8dddbf1642c0769803034ef007807508e6,2026-05-15T17:18:05+08:00,fix(claude): 增强首包延迟诊断,https://github.com/zhukunpenglinyutong/desktop-cc-gui/commit/e4aadd8dddbf1642c0769803034ef007807508e6,,
+b7083ebfab38612a023d17b8437e887a4fee3f98,2026-05-24T10:28:51+08:00,fix(threads): 收紧会话恢复与目录全量水合,https://github.com/zhukunpenglinyutong/desktop-cc-gui/commit/b7083ebfab38612a023d17b8437e887a4fee3f98,,
