@@ -40,7 +40,7 @@
   "compare_url": "https://github.com/zhukunpenglinyutong/desktop-cc-gui/compare/0dde06c18131725a2a569e83936fc549a641a9ba...bbf39fb043b47c74c3f81bb6ebd03a1420bb7cf3",
   "integrated_commits": 987,
   "nonmerge_commits": 905,
-  "window_status": "Candidate 30-day public main integration window. Full attribution review pending.",
-  "confirmed_public_corrections": null,
-  "ambiguous_public_events": null
+  "window_status": "30-day public main integration window reviewed by path, spec-file and keyword screen (not every commit). 0 confirmed A; 3 ambiguous events (E1 f4cb97b+bb58e69, E2 823727f, E3 b7083eb). See annotations/s02_followup_ayman_notes.md.",
+  "confirmed_public_corrections": 0,
+  "ambiguous_public_events": 3
 }
