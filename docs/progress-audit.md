@@ -1,5 +1,7 @@
 # CS 520 research progress audit · December 7, 2026
 
+The December 10 report includes both completed follow-up screens, S17’s full-scope exclusion and the results for RQ1 and RQ2. [Current research results](pilot-review-results.md) · [Historical case data](../results/pilot_reviews/historical_case_results.csv)
+
 On December 8, Rayan approved all 100 pilot scores and froze rubric v1.0. The grading status below describes the earlier December 7 audit. [Frozen rubric](../rubric/rubric_v1.0.md) · [Approved pilot scores](../annotations/pilot_consensus_v1.0.csv) [Paired review results](pilot-review-results.md) · [Outcome-free reconciliation worksheet](../annotations/pilot_reconciliation_v0.1.md)
 
 **Independent graders should start with the scoring guide and reading packet.** This report contains a prior reviewer's scores and downstream outcomes. [Independent review guide](../rubric/pilot-review-guide.md)

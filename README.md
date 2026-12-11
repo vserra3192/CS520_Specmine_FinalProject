@@ -1,4 +1,38 @@
-# SpecMine v1.1 — 500-repository sample
+# CS 520 replication package: specification quality and downstream corrections
+
+This repository contains the team's SpecMine study, the two submission PDFs and the exact pilot inputs. The study scored 20 specifications, screened two 30-day public histories, and documented why a third case lacked a full-scope observation window. The confirmed correction counts tied at zero. The observed Spearman coefficient is undefined.
+
+[Research paper (PDF)](output/pdf/CS520-SpecMine-Report.pdf) · [TA slides (PDF)](output/pdf/CS520-SpecMine-Slides.pdf) · [Detailed evidence and decision trail](docs/pilot-review-results.md)
+
+### Install and run
+
+Clone this repository. The clone contains the SpecMine sample archives, Parquet files, frozen specification texts, both original worksheets and the signed outcome registers. Use Python 3.11 and Git. The following commands run from the repository root and rebuild the analysis offline after dependency installation.
+
+```sh
+python3.11 -m venv .venv
+.venv/bin/python -m pip install -r requirements-study.txt
+.venv/bin/python scripts/audit_pilot.py
+.venv/bin/python scripts/compare_pilot_reviews.py
+```
+
+| Exhibit or result | Reproduction |
+|---|---|
+| Selection and sample sizes | The first command after installation verifies the 20 saved texts against the release and writes [inventory.json](results/pilot_audit/inventory.json). To replay selection from the full sample, use the data-loading cell followed by the sampling cell in section 7 of [the notebook](example.ipynb). For this optional replay, add pandas and Jupyter to the analysis environment. The [audit guide](docs/reproducing-the-audit.md) describes the saved settings. |
+| Table 1, pilot median and score profiles | The comparison script reads the original submissions, validates the frozen identifiers, text hashes and totals, and writes [paper_statistics.json](results/pilot_reviews/paper_statistics.json) and [paired_dimensions.csv](results/pilot_reviews/paired_dimensions.csv). Divide original matches by the 20 specs to reproduce each agreement percentage. The human-approved scores and exemplars are archived inputs. |
+| Figure 1 | The comparison script rebuilds [the two-panel PNG](figures/pilot_reviewer_scores.png) from the original reviewer totals and dimension scores. |
+| Table 2 and RQ2 | The same script joins each frozen profile to its verified baseline and writes [historical_case_results.csv](results/pilot_reviews/historical_case_results.csv). Empty S17 counts and dates denote exclusion. [S17 scope check](docs/s17-case-findings.md) |
+| Spearman and sensitivity calculation | In [paper_statistics.json](results/pilot_reviews/paper_statistics.json), `rq1_observed` uses confirmed counts only. The sensitivity field counts every recorded ambiguous event as a correction. Both use Pearson correlation of average ranks, and the observed calculation returns null for a constant rank vector. |
+| Manual classifications and upstream history | Start with the [pinned-history reproduction guide](docs/reproducing-the-audit.md). It includes commands for the S02 and S05 Git windows and points to signed judgments and frozen public evidence. Running these upstream checks requires network access or cached Git objects. |
+
+To regenerate without changing the saved comparison, pass `--out` to each audit script and `--figure` to the comparison script. The latter writes the figure at the path you supply. The data audit and comparison scripts use read-only source annotations. Source details for the upstream SpecMine distribution follow below.
+
+### Presentation and paper sources
+
+Open the [paper source](docs/final-report.html) and [presentation source](docs/ta-presentation.html) locally in a browser. The slides source includes a timed rehearsal cue after each slide (6 minutes 35 seconds total). The PDF print styles omit the cues. To re-export, use Chrome's Save as PDF, scale 100%, CSS page size, background graphics on, and browser headers/footers off. The paper uses Letter paper, 11-point main text, and one-inch margins.
+
+---
+
+## SpecMine v1.1 — 500-repository sample
 
 SpecMine is a large-scale corpus of **Spec-Driven Development (SDD)** artifacts
 mined from public GitHub repositories: the Markdown specifications that AI coding

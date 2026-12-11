@@ -1,0 +1,62 @@
+{
+  "full_credit_frozen": {
+    "acceptance_criteria": 8,
+    "clarity_conciseness": 12,
+    "references_constraints": 12,
+    "requirements_scope": 11,
+    "verification_guidance": 11
+  },
+  "median_frozen_score": 7.5,
+  "original_matches": {
+    "acceptance_criteria": 19,
+    "clarity_conciseness": 18,
+    "references_constraints": 19,
+    "requirements_scope": 18,
+    "verification_guidance": 19
+  },
+  "pilot_n": 20,
+  "rq1_observed": {
+    "correction_ranks": [
+      1.5,
+      1.5
+    ],
+    "corrections": [
+      0,
+      0
+    ],
+    "rho": null,
+    "score_ranks": [
+      1.0,
+      2.0
+    ],
+    "scores": [
+      5,
+      8
+    ],
+    "status": "undefined: insufficient rank variation"
+  },
+  "screened_case_order": [
+    "S02",
+    "S05"
+  ],
+  "sensitivity_all_reviewed_ambiguous_counted": {
+    "correction_ranks": [
+      2.0,
+      1.0
+    ],
+    "corrections": [
+      3,
+      0
+    ],
+    "rho": -1.0,
+    "score_ranks": [
+      1.0,
+      2.0
+    ],
+    "scores": [
+      5,
+      8
+    ],
+    "status": "defined"
+  }
+}

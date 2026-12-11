@@ -1,0 +1,4 @@
+review_id,file_url_sha16,text_sha256,rubric_version,requirements_scope,acceptance_criteria,clarity_conciseness,references_constraints,verification_guidance,total,status,start_exclusive,end_inclusive,confirmed_public_corrections,ambiguous_public_events
+S02,8a76efe36ad8430b,35af3d891d7043df56ea72dd1064ad72bf7678356110ff65a5243359e23046da,1.0,1,1,1,1,1,5,targeted public screen,2026-04-24T11:56:26Z,2026-05-24T11:56:26Z,0,3
+S05,2f60ea1ba1894647,1aad98bfbd0f8722e49b117eaa371e1b5caa9111ce542b8c0c1247cf62320f73,1.0,2,1,1,2,2,8,public integration screen; outcome exposure,2026-06-09T16:45:49Z,2026-07-09T16:45:49Z,0,0
+S17,a1c996b32ff52693,4d415cba5469139a3df4a21832f28b60ec6ddf1479215357a9c2739dd27a6a52,1.0,2,1,1,2,1,7,excluded_from_full_scored_scope_outcome_analysis,,,,

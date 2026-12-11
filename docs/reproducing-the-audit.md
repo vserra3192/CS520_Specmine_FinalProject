@@ -70,7 +70,11 @@ git -C "$s02_git" rev-list --count "$s02_merge..$s02_tip"
 git -C "$s02_git" log --reverse --full-history --no-merges --no-renames --format='%H %cI %s' "$s02_merge..$s02_tip" -- src/features/threads/utils/streamLatencyDiagnostics.ts src/features/threads/utils/streamLatencyDiagnostics.test.ts
 ~~~
 
-The range count is 987. The final command reproduces the eight review entries in Git traversal order. The baseline register records the branch choice and the pending outcome. [Baseline register](../results/pilot_audit/s02_baseline_check.json) · [Review queue](../results/pilot_audit/s02_path_review_queue.csv)
+The range count is 987. The final command reproduces the eight review entries in Git traversal order. The baseline register records the branch choice and Ayman’s signed screen totals. [Baseline register](../results/pilot_audit/s02_baseline_check.json) · [Review queue](../results/pilot_audit/s02_path_review_queue.csv)
+
+### Rebuild the historical comparison
+
+Run `.venv/bin/python scripts/compare_pilot_reviews.py` from the project root. The script joins the frozen profiles to the pre-code text hashes, checks the eight S02 queue classifications against the signed commit sheet, and groups the A and C rows by event ID. In S02, E1 occurs on two commits and contributes one ambiguous event. S17’s empty dates and counts denote its full-scope exclusion. The CSV retains both the five dimension scores and each total. [Historical case table](../results/pilot_reviews/historical_case_results.csv) · [S02 review](../annotations/s02_followup_review_ayman.csv) · [S17 verification instructions](s17-case-findings.md)
 
 ### December 7 audit files
 

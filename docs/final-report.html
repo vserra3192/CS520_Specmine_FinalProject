@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Specification quality and downstream corrections in SpecMine</title>
+<style>
+@page {size:letter; margin:1in; @bottom-center {content:counter(page);font:9pt Georgia;color:#53636b}}
+* {box-sizing:border-box} html {background:white;color:#17252c} body {margin:0;font:11pt/1.39 Georgia,"Times New Roman",serif}
+section {break-after:page} section:last-child {break-after:auto} h1,h2,h3,.by,.meta,caption,figcaption,table {font-family:Arial,Helvetica,sans-serif}
+h1 {font-size:25pt;line-height:1.12;letter-spacing:-.5pt;margin:8pt 0 10pt;color:#133640}
+h2 {font-size:16pt;line-height:1.17;margin:15pt 0 6pt;color:#133640} h3 {font-size:11.5pt;margin:10pt 0 3pt;color:#133640}
+section>h2:first-child {margin-top:0} p {margin:0 0 7pt} .meta {margin:0;color:#526771;font-size:9pt;letter-spacing:.7pt} .by {margin:0 0 14pt;font-size:11pt}
+a {color:#135a70;text-decoration:underline} table {border-collapse:collapse;width:100%;font-size:9.5pt;line-height:1.32;margin:5pt 0 10pt}
+td,th {padding:5pt 5pt;text-align:left;border-bottom:.6pt solid #becad0;vertical-align:top} th {border-top:1pt solid #245365;background:#edf3f4;color:#163a47}
+.num {text-align:right} caption,figcaption {text-align:left;font-size:9.5pt;line-height:1.3;color:#354b55} caption {margin-bottom:4pt} figure {margin:9pt 0} figure img {width:100%;display:block}
+ol,ul {margin:3pt 0 9pt;padding-left:18pt} li {margin-bottom:4pt} .refs {font-size:10pt}.refs li {margin-bottom:8pt} .equation {font-family:Georgia;font-weight:bold}
+@media screen {body{max-width:8.5in;margin:auto;padding:.6in 1in}section{margin-bottom:.5in}}
+</style></head><body>
+
+<section>
+<p class="meta">CS 520 FINAL PROJECT &nbsp; / &nbsp; MSR 2027 MINING CHALLENGE</p>
+<h1>Specification quality and downstream corrections in SpecMine</h1>
+<p class="by">Victor Serra, Rayan Oukani and Ayman Blanco &nbsp; · &nbsp; December 2026</p>
+<h2>1. Introduction</h2>
+<p>A specification can describe exactly what should happen when a feature works and still leave a developer guessing how to verify it. Does that difference show up in the fixes that follow implementation? Public repository histories offer a way to investigate, provided we can identify what the specification said before the code existed and why a later change was necessary.</p>
+<p><strong>RQ1.</strong> Are higher-quality specifications associated with fewer specification-related follow-up corrections? <strong>RQ2.</strong> Which characteristics of a specification are associated with better downstream outcomes?</p>
+<p>We scored 20 specifications from 18 repositories and traced two scored, pre-implementation versions through 30 days of public follow-up. The cases scored 5/10 and 8/10. Both screens found zero confirmed specification-related corrections. The lower-scoring case also had three events whose attribution remained uncertain. The higher-scoring case had no such events in its screen. With identical confirmed counts, Spearman’s rank correlation is undefined. Three rubric dimensions change together across the two cases, so we cannot isolate a characteristic that predicts fewer corrections. A third case demonstrates why even a verified dashboard release may lack a defensible start date for the full scored feature.</p>
+<h2>2. Background and related work</h2>
+<p>The MSR 2027 Mining Challenge asks whether specification quality predicts smoother implementation and how to establish the relationship between a specification and its code [1]. We used the challenge’s <strong>SpecMine</strong> sample [2]. Its specification texts and pull-request file lists support case discovery. We then examined Git revisions and public integration records to establish the order of specification, implementation and follow-up.</p>
+<p>Lucassen et al. describe criteria for assessing the quality of agile user stories and a tool for detecting defects in their text [3]. Our rubric likewise makes judgments about requirements explicit, but our unit is a complete specification. We ask whether its properties correspond to later changes in a repository. Herzig et al. found that issue-tracker labels can misclassify features and maintenance as defects [4]. Our outcome requires an additional attribution judgment: even a genuine bug fix can concern a different feature from the specification under study.</p>
+</section>
+
+<section>
+<h2>3. Methodology</h2>
+<h3>Sample and scoring</h3>
+<p>We used the July 2026 SpecMine v1.1 sample. The broad census contains 28,583 specification texts across 415 repositories. The team recovered its original calibration sample by applying the saved notebook filters to English Spec Kit feature specifications and OpenSpec change proposals or archived changes with successfully fetched text and 80–2,500 words. Of the eligible records, 17,013 had readable text. The sampler ordered stable file IDs by a hash seeded with 520, removed duplicate text hashes, rotated across tool and length bands, and capped each repository at two documents. It returned 10 texts per tool. Eight were short (up to 300 words), six medium (301–800), and six long. We verified all 20 saved text hashes.</p>
+<p>Two reviewers scored five dimensions from 0 (missing or inadequate) through 1 (partial) to 2 (adequate for the task). Scope concerns the requested behavior and its boundaries. Acceptance criteria specify observable success. Clarity concerns ambiguity and redundancy. References and constraints supply implementation context. Verification guidance explains how to exercise and inspect the feature. A total requires five numeric judgments with reasons. Unknown or inapplicable values would leave a total missing. Both reviewers completed all 100 cells.</p>
+<p>We measured exact agreement on the original submissions before reconciliation. Rayan adjudicated the seven disputed cells, verified the transcription of the 93 agreements with Codex assistance, and adopted the original anchors as rubric v1.0. The approved scores carry forward from v0.1. We retained both original worksheets, distinct from the frozen consensus sheet.</p>
+<h3>Historical selection and outcome</h3>
+<p>Fourteen of the 20 specifications shared an exact path with a merged, code-changing pull request. We treated these as leads. We inspected selected histories for a specification revision that preceded the feature code, matched its bytes to the scored copy, and traced integration of the scored scope. Two cases supported follow-up, one in an OpenSpec project (S02) and one in a Spec Kit project (S05). Other histories illustrated co-introduction of spec and code, later edits to the scored text, or partial delivery. We make no eligibility judgment about leads that received only an initial screen.</p>
+<p>For each reviewed case we examined publicly integrated changes after the verified merge through 30 days later, inclusive of the endpoint. We counted distinct events. Class A requires evidence that a baseline omission, ambiguity or misunderstanding contributed to a correction. Class B covers unrelated work or intentional expansion. Class C preserves plausible but uncertain attribution. An unavailable or ineligible window has a missing outcome. We recorded the window, sources and coverage separately for each case.</p>
+<p>For RQ1 we planned Spearman’s correlation between frozen total and confirmed count, using average ranks for ties. We also examined how alternative treatment of ambiguous events affects the ordering. For RQ2 we compared the two five-score profiles and checked which dimensions varied independently.</p>
+</section>
+
+<section>
+<h2>4. Results</h2>
+<h3>4.1 Pilot scores and agreement</h3>
+<p>The original submissions agreed on 93 of 100 dimension scores. Fourteen specifications matched on all five dimensions. The seven discrepancies were each one point. Six specifications received the maximum score from both reviewers. The frozen totals ranged from 2 to 10, with a median of 7.5. The rubric gave its lowest full-credit frequency to acceptance criteria (8 of 20).</p>
+<table><caption><strong>Table 1.</strong> Calibration results across 20 specifications per dimension. Exact matches use the two original submissions. Full credit uses the frozen scores.</caption>
+<tr><th>Dimension</th><th class="num">Original matches</th><th class="num">Agreement</th><th class="num">Frozen score of 2</th></tr>
+<tr><td>Requirements and scope</td><td class="num">18/20</td><td class="num">90%</td><td class="num">11/20</td></tr>
+<tr><td>Testable acceptance criteria</td><td class="num">19/20</td><td class="num">95%</td><td class="num">8/20</td></tr>
+<tr><td>Clarity and lack of redundancy</td><td class="num">18/20</td><td class="num">90%</td><td class="num">12/20</td></tr>
+<tr><td>References and constraints</td><td class="num">19/20</td><td class="num">95%</td><td class="num">12/20</td></tr>
+<tr><td>Verification guidance</td><td class="num">19/20</td><td class="num">95%</td><td class="num">11/20</td></tr></table>
+<figure><img src="../figures/pilot_reviewer_scores.png" alt="Two plots showing the original reviewer totals and dimension scores for 20 specifications"><figcaption><strong>Figure 1.</strong> Each reviewer contributed one total per specification (left) and one score per dimension per specification (right). Each total sums five 0–2 ratings.</figcaption></figure>
+<p>The approved higher-scoring examples were S03, S04, S06, S07 and S14 (10/10). We included both short and both medium texts among the six tied cases. Sample order broke the tie between long texts S06 and S12. The five lower examples were S01 (2/10) and S02, S09, S10 and S19 (5/10 each). The reviewers labeled the latter four mixed. Two short documentation tasks illustrate the difference: S01 lists Jira API calls but leaves the promised traversal sequence open. S14 gives the lookup order for an agent definition and tells the reader how to check it. These examples illustrate grading; selection for follow-up required separate historical evidence.</p>
+</section>
+
+<section>
+<h3>4.2 Historical outcomes and the research questions</h3>
+<table><caption><strong>Table 2.</strong> Frozen scores and publicly observed events. Intervals are in UTC in 2026. S17 had no eligible full-scope window.</caption>
+<tr><th>Specification</th><th class="num">Score</th><th>Follow-up window</th><th class="num">Confirmed</th><th class="num">Ambiguous</th></tr>
+<tr><td>S02 · Stream diagnostics</td><td class="num">5/10</td><td>Apr 24–May 24, main</td><td class="num">0</td><td class="num">3</td></tr>
+<tr><td>S05 · Mail transport</td><td class="num">8/10</td><td>Jun 9–Jul 9, develop</td><td class="num">0</td><td class="num">0</td></tr>
+<tr><td>S17 · Usage dashboard</td><td class="num">7/10</td><td>Excluded</td><td class="num">—</td><td class="num">—</td></tr></table>
+<p><strong>S02.</strong> Feature PR 408 entered a version branch, and PR 418 integrated the same tree into main. In the ensuing 987-commit range, Ayman checked eight commits touching the two diagnostic paths and searched specification changes, paths and commit subjects. His signed, AI-assisted register records ten reviewed commits: six unrelated and four ambiguous. Two ambiguous commits widened the set of supported engines and form one event. Another change traced a recurring stall to the backend. The third refined when tool output should suppress an upstream-pending warning. Each could reflect a baseline gap or a different cause. The search did not exhaustively cover the backend or public issue and PR discussions.</p>
+<p><strong>S05.</strong> PR 1001 integrated the provider-selection feature into develop. The screen covered 180 newly reachable commits and identified 69 PRs merged in the interval. Ayman checked the nine mailing-path commits and corroborated all nine unrelated classifications. One changed the mailing service to implement separately specified encounter notifications. Counting edits to the same file would have misclassified that work.</p>
+<p><strong>S17.</strong> Victor traced five integrations through dashboard PR 571. At that milestone the normal query path returned cumulative counts for tools active in the selected period. The timeline also omitted required filters. Later checks did not establish a full-scope integration, so we excluded the case from both outcome analyses.</p>
+<p><strong>RQ1: total quality and corrections.</strong> For S02 and S05, respectively, scores of 5 and 8 have ranks (1, 2). The confirmed counts (0, 0) have tied ranks (1.5, 1.5). Spearman’s ρ is the correlation of those rank vectors. The second vector has zero variance, so <strong>observed ρ is undefined</strong>. There is no interpretable p-value. Counting all three ambiguous events as corrections would give counts (3, 0) and a hypothetical ρ of −1. Any two oppositely ordered, untied pairs have that value. This sensitivity calculation cannot establish an association or bound missed events.</p>
+<p><strong>RQ2: individual characteristics.</strong> In Table 1 order, the two profiles are (1, 1, 1, 1, 1) for S02 and (2, 1, 1, 2, 2) for S05. Scope, references and verification change together. Acceptance criteria and clarity are constant. The observed evidence cannot distinguish which characteristic, if any, predicts fewer corrections.</p>
+</section>
+
+<section>
+<h2>5. Discussion and threats to validity</h2>
+<p><strong>What a follow-up can establish.</strong> The symptom in S02 returned, but the later investigation identified a backend cause while the scored text described frontend diagnostics. A repeated symptom alone cannot establish a specification defect. Counting just that backend event as confirmed changes the comparison from (0, 0) to (1, 0). The case records make that judgment explicit and reversible. Similarly, the S17 dashboard was visible to users while key parts of its scored contract remained unverified. The observation start depends on what counts as delivery.</p>
+<p><strong>Selection and comparability.</strong> The 20 specifications were chosen to calibrate a rubric across tools and lengths. Verifiable chronology and accessible histories determined which cases advanced. The comparison therefore favors projects with traceable artifacts. The two screened cases differ in task type, repository, branch practices and release activity. With one case per setting we cannot separate these influences from specification quality or draw a population estimate.</p>
+<p><strong>Measurement.</strong> Equal 30-day windows control elapsed time, but the searches differed in coverage. S05 included a repository-wide change screen and public discussion evidence. S02 used a targeted path, spec and keyword search. Private decisions, missed indirect changes and work outside the interval could affect either outcome. We retained uncertain attributions, deduplicated commits representing one event and kept the missing S17 counts separate. Evidence of zero confirmed events describes what the search detected.</p>
+<p><strong>Reviewer provenance.</strong> Victor reported using AI to summarize structure and scope and explain terms. His general disclosure reported no prior outcomes, while his S05 worksheet recorded prior outcome discussion. Codex had also seen S05’s outcome when assisting reconciliation. Ayman described AI help with grading and terminology. His disclosure leaves prior access to the other worksheet and outcomes unspecified. We interpret 93% as descriptive agreement between submissions. We use S05 only as a descriptive historical case. Frozen scores, original reasons and AI-assisted adjudication records allow others to audit each decision.</p>
+<h2>6. Conclusion</h2>
+<p>We produced a five-dimension rubric, 20 reconciled specification profiles and an auditable comparison of two historical windows. The comparison leaves both research questions open. It also identifies two concrete requirements for a larger study: lock quality ratings before reviewers see follow-up evidence, and apply one cross-repository search and attribution protocol. Verifying the delivery of the scored scope before starting the clock would avoid treating partial implementations as clean follow-up periods.</p>
+<p><strong>Replication.</strong> The public <a href="https://github.com/vserra3192/CS520_Specmine_FinalProject">CS 520 replication repository</a> includes the sampled texts, original reviews, approved scores, case evidence and executable figure and table checks. Its README lists the installation and reproduction commands.</p>
+</section>
+
+<section>
+<h2>References</h2>
+<ol class="refs">
+<li>MSR 2027. <a href="https://2027.msrconf.org/track/msr-2027-mining-challenge">Mining Challenge: SpecMine</a>. Challenge description, especially “Anatomy and quality of specifications,” “The spec-code relationship,” and “Human-AI collaboration around specs.”</li>
+<li>SpecMine project. <a href="https://github.com/shyamagarwal13/specmine-official">SpecMine v1.1: curated 500-repository sample</a>, July 2026. The study uses the broad-census texts, metadata and PR records from this sample. <a href="https://doi.org/10.5281/zenodo.22102779">Full dataset record</a>.</li>
+<li>Garm Lucassen, Fabiano Dalpiaz, Jan Martijn E. M. van der Werf and Sjaak Brinkkemper. “Improving agile requirements: the Quality User Story framework and tool.” <i>Requirements Engineering</i> 21, 383–403 (2016). <a href="https://doi.org/10.1007/s00766-016-0250-x">doi:10.1007/s00766-016-0250-x</a>.</li>
+<li>Kim Herzig, Sascha Just and Andreas Zeller. “It’s Not a Bug, It’s a Feature: How Misclassification Impacts Bug Prediction.” <i>Proceedings of the 35th International Conference on Software Engineering</i>, 392–401 (2013). <a href="https://doi.org/10.1109/ICSE.2013.6606585">doi:10.1109/ICSE.2013.6606585</a>.</li>
+</ol>
+<h2>Appendix A. Contributions statement</h2>
+<h3>Victor Serra</h3><ul><li>Scored all 20 pilot specifications as Reviewer A and supplied supporting rationales.</li><li>Verified the S05 pre-code text and implementation. Checked historical leads for S07, S11 and S15.</li><li>Traced S17 through five dashboard deliveries and documented the evidence for excluding its full-scope outcome.</li></ul>
+<h3>Ayman Blanco</h3><ul><li>Scored all 20 specifications as Reviewer B and supplied supporting rationales.</li><li>Reviewed and documented the nine mailing-path changes for S05.</li><li>Reviewed and signed off on S02’s ten commit classifications, grouped the ambiguous events and documented coverage limits.</li></ul>
+<h3>Rayan Oukani</h3><ul><li>Adjudicated the seven disputed scores, approved the 93 matching transcriptions and froze rubric v1.0.</li><li>Approved the ten calibration examples and coordinated the S02 baseline handoff and reproduction materials.</li><li>Directed the AI-assisted synthesis of the evidence into the case comparison, statistical analysis and submission materials.</li></ul>
+</section>
+</body></html>

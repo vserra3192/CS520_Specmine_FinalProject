@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Do clearer specifications lead to fewer fixes?</title><style>
+@page {size:12.8in 7.2in;margin:0}
+*{box-sizing:border-box}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:#15343d;background:#e2e9e8}
+.slide{width:12.8in;height:7.2in;padding:.60in .66in .50in;position:relative;break-after:page;background:#fbfbf6;overflow:hidden}.slide:last-of-type{break-after:auto}
+h1,h2,h3,p{margin:0}h1{font-size:50pt;line-height:1.03;letter-spacing:-2pt}h2{font-size:34pt;line-height:1.08;letter-spacing:-1.25pt;margin-bottom:.15in}
+h3{font-size:19pt;margin-bottom:.12in}p,li{font-size:18pt;line-height:1.35}.sub{color:#36525a;font-size:19pt;max-width:10.8in}.band{color:#8fced0;font-size:14pt;margin-bottom:.4in}.cover{background:#123a43;color:#f7faf6;padding-top:.8in}.cover h1{max-width:11.2in}.cover .summary{max-width:10.3in;margin-top:.4in;font-size:23pt;line-height:1.28}.authors{position:absolute;bottom:.72in;font-size:17pt;color:#dcebee}
+.columns{display:grid;grid-template-columns:1fr 1fr;gap:.5in;margin-top:.45in}.columns.wide{grid-template-columns:1.2fr 1fr}.part{border-top:2px solid #398287;padding-top:.16in}.part p+p{margin-top:.14in}
+.stat{font-size:58pt;color:#086e71;line-height:1.06;letter-spacing:-2pt;font-weight:bold}.stat small{font-size:27pt;font-weight:normal;letter-spacing:-.5pt}
+.key{font-weight:700;color:#086e71}.foot{position:absolute;bottom:.3in;left:.68in;right:.68in;color:#48616a;font-size:11pt}.page{float:right}
+table{width:100%;border-collapse:collapse;margin-top:.30in;font-size:18pt}th{font-size:13pt;color:#4b636b;font-weight:600}td,th{padding:.13in .08in;text-align:left;border-bottom:1px solid #a7babb}td b{color:#09696f}.num{text-align:right}
+.case-note{margin-top:.20in;max-width:10.9in;font-size:16.5pt}.rank{font-size:30pt;color:#0c6469;letter-spacing:-.5pt;font-weight:700;margin:.12in 0}
+ul{padding:0 0 0 .27in;margin:.14in 0}li{margin-bottom:.12in}.flow{margin-top:.28in}.step{display:grid;grid-template-columns:2.0in 1fr;gap:.25in;padding:.16in 0;border-top:1px solid #a7babb;align-items:baseline}.step strong{font-size:22pt;color:#086e71}.step p{font-size:18pt}
+details{max-width:12.8in;background:white;margin:0 auto 16px;padding:10px 24px;color:#314a4c}details p{font-size:13pt;max-width:9.5in;margin:.1in 0}
+@media print{body{background:white;-webkit-print-color-adjust:exact;print-color-adjust:exact}details{display:none}}
+@media screen{.slide{margin:12px auto 0;box-shadow:0 2px 10px #9caaaa}}
+</style></head><body>
+<section class="slide cover">
+<p class="band">CS 520 &nbsp; / &nbsp; MSR 2027 Mining Challenge</p>
+<h1>Do clearer specifications<br>lead to fewer fixes?</h1>
+<p class="summary">Of 20 SpecMine specifications we scored, two had follow-up screens, and neither screen confirmed a specification-related correction.</p>
+<p class="authors">Victor Serra, Rayan Oukani and Ayman Blanco<br><i>December 2026</i></p>
+</section>
+<details><summary>Rehearsal cue · Rayan · 0:00–0:35</summary><p>Why would a team spend time improving a spec? One plausible payoff is fewer later corrections. Our first question was whether higher total scores track fewer fixes. Our second was whether particular parts of a specification matter more than others. Introduce SpecMine as the source and distinguish the 20 scored texts from the two cases in which follow-up could be studied.</p></details>
+
+<section class="slide"><h2>How we linked a specification to a fix</h2>
+<p class="sub">We asked whether the total score or any one of its five dimensions tracked fewer later corrections.</p>
+<div class="flow">
+<div class="step"><strong>Sample</strong><p>20 texts from 18 repositories, split evenly between Spec Kit and OpenSpec.</p></div>
+<div class="step"><strong>Grade</strong><p>Two worksheets, five dimensions scored 0–2. Reconcile differences and freeze each total out of 10.</p></div>
+<div class="step"><strong>Trace</strong><p>Match the scored text to a pre-code revision. Identify the merge that delivered the scored feature.</p></div>
+<div class="step"><strong>Review</strong><p>Screen 30 days of public changes. Group commits into events and distinguish confirmed corrections from uncertain attribution.</p></div></div>
+<p class="foot">SpecMine v1.1, July 2026 sample. Public records capture only part of development history.<span class="page">2</span></p></section>
+<details><summary>Rehearsal cue · Rayan · 0:35–1:30</summary><p>Our original sample balances tools and length bands; at most two texts came from one repository. Co-changing a spec file and a code file identified leads. We checked chronology and content because a document updated after implementation could already contain the fix. The observation window starts at integration and the final day is included.</p></details>
+
+<section class="slide"><h2>How the reviewers scored the pilot</h2>
+<div class="columns wide"><div class="part"><h3>Exact matches per dimension</h3>
+<table><thead><tr><th>Dimension</th><th class="num">Matches / 20</th></tr></thead><tbody>
+<tr><td>Requirements and scope</td><td class="num">18</td></tr><tr><td>Acceptance criteria</td><td class="num">19</td></tr><tr><td>Clarity</td><td class="num">18</td></tr><tr><td>References and constraints</td><td class="num">19</td></tr><tr><td>Verification guidance</td><td class="num">19</td></tr></tbody></table></div>
+<div class="part"><p class="stat">93 <small>/ 100</small></p><p>dimension scores matched before reconciliation.</p><p>All seven differences were one point. The frozen totals ranged from <b>2 to 10</b>, with a median of <b>7.5</b>.</p></div></div>
+<p class="foot">Original reviewer worksheets and frozen pilot scores. AI assistance and uncertain blinding limit interpretation of agreement.<span class="page">3</span></p></section>
+<details><summary>Rehearsal cue · Rayan · 1:30–2:20</summary><p>Acceptance criteria describe what must happen. Verification guidance says how a developer could check that it happens. Fourteen specifications had matching five-score profiles. The agreement statistic is descriptive because reviewers used AI and prior exposure is uncertain. Hand over to Ayman for the historical outcomes.</p></details>
+
+<section class="slide"><h2>RQ1: Two screens found zero confirmed fixes</h2>
+<p class="sub">S02 and S05 each had a verified pre-code text and a 30-day public follow-up window.</p>
+<table><thead><tr><th>Case</th><th class="num">Quality / 10</th><th class="num">Confirmed fixes</th><th class="num">Ambiguous events</th></tr></thead><tbody>
+<tr><td>S02 · Stream diagnostics</td><td class="num">5</td><td class="num">0</td><td class="num"><b>3</b></td></tr>
+<tr><td>S05 · Mail transport</td><td class="num">8</td><td class="num">0</td><td class="num">0</td></tr>
+<tr><td>S17 · Usage dashboard</td><td class="num">7</td><td class="num">—</td><td class="num">—</td></tr></tbody></table>
+<div class="columns"><div class="part"><h3>One ambiguous S02 event</h3><p>A stream stall recurred. A later fix addressed the backend, while the original spec covered frontend diagnostics.</p></div>
+<div class="part"><h3>Why S17 has no count</h3><p>The dashboard shipped. We found no release that also fulfilled the scored time-window and filtering requirements.</p></div></div>
+<p class="foot">S02, targeted search on main. S05, broader integration screen on develop. A dash means the window was ineligible.<span class="page">4</span></p></section>
+<details><summary>Rehearsal cue · Ayman · 2:20–3:35</summary><p>In S02 ten coded commits gave six unrelated changes and four ambiguous rows. Two rows covered the same engine extension, so the event count is three. Third event: suppressing an upstream-pending warning when tool output was arriving. S05 had a larger public discussion screen. A mailing-service edit implemented encounter notifications under another specification. Its path alone would have pointed to the wrong feature. For S17 the missing count stays missing.</p></details>
+
+<section class="slide"><h2>Why Spearman’s correlation is undefined</h2>
+<p class="sub">Spearman’s ρ compares the ranks of quality scores with the ranks of correction counts.</p>
+<div class="columns"><div class="part"><h3>Observed ranks for S02 and S05</h3><p class="rank">Quality: &nbsp; 1, 2</p><p class="rank">Fixes: &nbsp; 1.5, 1.5</p><p>Both confirmed counts are zero. Their tied ranks have zero variance, so the correlation has no defined value.</p></div>
+<div class="part"><h3>Sensitivity to attribution</h3><p>Counting all three ambiguous S02 events as corrections gives S02 three and S05 zero.</p><p>The hypothetical <b>ρ = −1</b> follows from two oppositely ordered pairs. This assumption supplies no reliable estimate of an association.</p></div></div>
+<p class="foot">Two screened cases. The sensitivity scenario includes only the events already recorded in the review.<span class="page">5</span></p></section>
+<details><summary>Rehearsal cue · Ayman · 3:35–4:45</summary><p>The scores are five and eight. Both counts rank equally, midway between one and two. Correlating a changing quantity with a constant one entails dividing by zero. It would be incorrect to report rho equals zero. If someone asks about a p-value, the observed coefficient itself is undefined. Even moving one uncertain S02 event into confirmed would reverse the rank order under that alternative assumption. Hand over to Victor for the dimension comparison.</p></details>
+
+<section class="slide"><h2>RQ2: Three dimensions changed together</h2>
+<p class="sub">Only one pair of scored profiles had follow-up evidence.</p>
+<table><thead><tr><th>Case</th><th class="num">Scope</th><th class="num">Acceptance</th><th class="num">Clarity</th><th class="num">References</th><th class="num">Verification</th></tr></thead><tbody>
+<tr><td>S02</td><td class="num">1</td><td class="num">1</td><td class="num">1</td><td class="num">1</td><td class="num">1</td></tr>
+<tr><td>S05</td><td class="num"><b>2</b></td><td class="num">1</td><td class="num">1</td><td class="num"><b>2</b></td><td class="num"><b>2</b></td></tr></tbody></table>
+<div class="columns"><div class="part"><h3>What varied</h3><p>S05 gained one point each for scope, references and verification. This comparison cannot separate their contributions.</p></div><div class="part"><h3>What stayed constant</h3><p>Both cases scored one on acceptance and clarity. Neither dimension supplies a contrast with the outcome.</p></div></div>
+<p class="foot">Scores use the frozen rubric, with each dimension ranging from 0 to 2.<span class="page">6</span></p></section>
+<details><summary>Rehearsal cue · Victor · 4:45–5:45</summary><p>Point to the three elevated cells in S05. Even if S02 had more confirmed corrections, all three characteristics would change together. The 18 other quality profiles help us describe how specifications are written, but they cannot enter this outcome comparison without reviewed historical windows.</p></details>
+
+<section class="slide"><h2>What a larger study would need</h2>
+<p class="sub">The pilot leaves both associations open. It shows where stronger evidence would change the comparison.</p>
+<div class="flow"><div class="step"><strong>Timing</strong><p>Lock ratings before anyone sees outcomes. S05 had prior exposure during scoring or adjudication.</p></div>
+<div class="step"><strong>Delivery</strong><p>Identify when the full scored behavior shipped. S17’s visible dashboard preceded evidence for the full contract.</p></div>
+<div class="step"><strong>Coverage</strong><p>Apply the same follow-up search across more repositories and comparable tasks. Keep uncertain events visible.</p></div></div>
+<p class="case-note">A later change to the same file, or even the same symptom, can have a different cause.</p>
+<p class="foot">MSR 2027 Mining Challenge, SpecMine pilot. Replication repository: vserra3192/CS520_Specmine_FinalProject.<span class="page">7</span></p></section>
+<details><summary>Rehearsal cue · Victor · 5:45–6:35</summary><p>Use the 25-second buffer for transitions. The research contribution is the auditable chain from text to delivery to a classified event, and the reasons we excluded weak evidence. A broader design would need more variation in both scores and confirmed outcomes. Invite questions on the ambiguous events, window or rubric.</p></details>
+</body></html>

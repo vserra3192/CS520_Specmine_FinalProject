@@ -4,6 +4,8 @@ import argparse
 import csv
 import hashlib
 import json
+import re
+from statistics import correlation, median
 from collections import Counter
 from pathlib import Path
 
@@ -57,6 +59,63 @@ def plot(totals, pairs, path):
     path.parent.mkdir(parents=True, exist_ok=True)
     fig.savefig(path, dpi=150, facecolor="white")
     plt.close(fig)
+
+
+def historical_case_rows(frozen, s05):
+    s02 = json.loads((RESULTS / "s02_baseline_check.json").read_bytes())
+    s17 = json.loads((RESULTS / "s17_case_findings.json").read_bytes())
+    with (ROOT / "annotations/s02_followup_review_ayman.csv").open(newline="") as f:
+        decisions = list(csv.DictReader(f))
+    by_sha = {r["commit_sha"]: r for r in decisions}
+    if len(by_sha) != len(decisions):
+        raise ValueError("Duplicate S02 commit in the coding sheet")
+    with (RESULTS / "s02_path_review_queue.csv").open(newline="") as f:
+        for r in csv.DictReader(f):
+            if by_sha[r["commit_sha"]]["classification"] != r["classification"]:
+                raise ValueError(f"S02 queue disagrees with the coding sheet for {r['commit_sha']}")
+    events = {"A": set(), "C": set()}
+    for r in decisions:
+        label = r["classification"]
+        if label == "B":
+            continue
+        event = re.match(r"Event (E\d+)\b", r["reason"])
+        if label not in events or not event:
+            raise ValueError(f"Expected an event ID and A/B/C classification for {r['commit_sha']}")
+        events[label].add(event[1])
+    if (events["A"] & events["C"] or len(events["A"]) != s02["confirmed_public_corrections"]
+            or len(events["C"]) != s02["ambiguous_public_events"]):
+        raise ValueError("S02 event coding disagrees with the window summary")
+
+    rows = []
+    for record, digest, window, status in (
+        (s02, s02["baseline_sha256"], s02, "targeted public screen"),
+        (s05, s05["text_sha256"], s05, "public integration screen; outcome exposure"),
+        (s17, s17["baseline_sha256"], s17["followup"], s17["decision"]),
+    ):
+        key = record["review_id"]
+        score = frozen[key]
+        if digest != score["text_sha256"] or record.get("file_url_sha16", score["file_url_sha16"]) != score["file_url_sha16"]:
+            raise ValueError(f"Historical baseline differs from frozen text for {key}")
+        row = {k: score[k] for k in ("review_id", "file_url_sha16", "text_sha256", "rubric_version", *DIMENSIONS, "total")}
+        row["status"] = status
+        row.update({k: window[k] for k in ("start_exclusive", "end_inclusive", "confirmed_public_corrections", "ambiguous_public_events")})
+        rows.append(row)
+    return rows
+
+
+def spearman_check(scores, counts):
+    """Compute Pearson correlation of average ranks, including ties."""
+    def ranks(values):
+        groups = {}
+        for rank, value in enumerate(sorted(values), start=1):
+            groups.setdefault(value, []).append(rank)
+        return [sum(groups[value]) / len(groups[value]) for value in values]
+
+    x, y = ranks(scores), ranks(counts)
+    defined = len(set(x)) > 1 and len(set(y)) > 1
+    return {"scores": scores, "corrections": counts, "score_ranks": x, "correction_ranks": y,
+            "rho": correlation(x, y) if defined else None,
+            "status": "defined" if defined else "undefined: insufficient rank variation"}
 
 
 def main(out, figure, draft):
@@ -133,6 +192,20 @@ def main(out, figure, draft):
     write_csv(out / "paired_dimensions.csv", pairs, list(pairs[0]))
     write_csv(out / "submitted_totals.csv", totals, list(totals[0]))
     write_json(out / "s05_provisional_join.json", join)
+    historical = historical_case_rows(frozen, join)
+    write_csv(out / "historical_case_results.csv", historical, list(historical[0]))
+    screened = [r for r in historical if r["confirmed_public_corrections"] is not None]
+    scores = [int(r["total"]) for r in screened]
+    confirmed = [r["confirmed_public_corrections"] for r in screened]
+    inclusive = [r["confirmed_public_corrections"] + r["ambiguous_public_events"] for r in screened]
+    write_json(out / "paper_statistics.json", {
+        "pilot_n": len(frozen), "median_frozen_score": median(int(r["total"]) for r in frozen.values()),
+        "original_matches": dict(Counter(r["dimension"] for r in pairs if r["comparison"] == "match")),
+        "full_credit_frozen": {d: sum(r[d] == "2" for r in frozen.values()) for d in DIMENSIONS},
+        "screened_case_order": [r["review_id"] for r in screened],
+        "rq1_observed": spearman_check(scores, confirmed),
+        "sensitivity_all_reviewed_ambiguous_counted": spearman_check(scores, inclusive),
+    })
     plot(totals, pairs, figure)
     if draft:
         # A team's working copy can only be created once. Routine reruns never write here.
