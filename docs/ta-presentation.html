@@ -9,7 +9,7 @@ h3{font-size:19pt;margin-bottom:.12in}p,li{font-size:18pt;line-height:1.35}.sub{
 .stat{font-size:58pt;color:#086e71;line-height:1.06;letter-spacing:-2pt;font-weight:bold}.stat small{font-size:27pt;font-weight:normal;letter-spacing:-.5pt}
 .key{font-weight:700;color:#086e71}.foot{position:absolute;bottom:.3in;left:.68in;right:.68in;color:#48616a;font-size:11pt}.page{float:right}
 table{width:100%;border-collapse:collapse;margin-top:.30in;font-size:18pt}th{font-size:13pt;color:#4b636b;font-weight:600}td,th{padding:.13in .08in;text-align:left;border-bottom:1px solid #a7babb}td b{color:#09696f}.num{text-align:right}
-.case-note{margin-top:.20in;max-width:10.9in;font-size:16.5pt}.rank{font-size:30pt;color:#0c6469;letter-spacing:-.5pt;font-weight:700;margin:.12in 0}
+.case-note{margin-top:.20in;max-width:10.9in;font-size:16.5pt}
 ul{padding:0 0 0 .27in;margin:.14in 0}li{margin-bottom:.12in}.flow{margin-top:.28in}.step{display:grid;grid-template-columns:2.0in 1fr;gap:.25in;padding:.16in 0;border-top:1px solid #a7babb;align-items:baseline}.step strong{font-size:22pt;color:#086e71}.step p{font-size:18pt}
 details{max-width:12.8in;background:white;margin:0 auto 16px;padding:10px 24px;color:#314a4c}details p{font-size:13pt;max-width:9.5in;margin:.1in 0}
 @media print{body{background:white;-webkit-print-color-adjust:exact;print-color-adjust:exact}details{display:none}}
@@ -52,12 +52,15 @@ details{max-width:12.8in;background:white;margin:0 auto 16px;padding:10px 24px;c
 <p class="foot">S02, targeted search on main. S05, broader integration screen on develop. A dash means the window was ineligible.<span class="page">4</span></p></section>
 <details><summary>Rehearsal cue · Ayman · 2:20–3:35</summary><p>In S02 ten coded commits gave six unrelated changes and four ambiguous rows. Two rows covered the same engine extension, so the event count is three. Third event: suppressing an upstream-pending warning when tool output was arriving. S05 had a larger public discussion screen. A mailing-service edit implemented encounter notifications under another specification. Its path alone would have pointed to the wrong feature. For S17 the missing count stays missing.</p></details>
 
-<section class="slide"><h2>Why Spearman’s correlation is undefined</h2>
-<p class="sub">Spearman’s ρ compares the ranks of quality scores with the ranks of correction counts.</p>
-<div class="columns"><div class="part"><h3>Observed ranks for S02 and S05</h3><p class="rank">Quality: &nbsp; 1, 2</p><p class="rank">Fixes: &nbsp; 1.5, 1.5</p><p>Both confirmed counts are zero. Their tied ranks have zero variance, so the correlation has no defined value.</p></div>
-<div class="part"><h3>Sensitivity to attribution</h3><p>Counting all three ambiguous S02 events as corrections gives S02 three and S05 zero.</p><p>The hypothetical <b>ρ = −1</b> follows from two oppositely ordered pairs. This assumption supplies no reliable estimate of an association.</p></div></div>
-<p class="foot">Two screened cases. The sensitivity scenario includes only the events already recorded in the review.<span class="page">5</span></p></section>
-<details><summary>Rehearsal cue · Ayman · 3:35–4:45</summary><p>The scores are five and eight. Both counts rank equally, midway between one and two. Correlating a changing quantity with a constant one entails dividing by zero. It would be incorrect to report rho equals zero. If someone asks about a p-value, the observed coefficient itself is undefined. Even moving one uncertain S02 event into confirmed would reverse the rank order under that alternative assumption. Hand over to Victor for the dimension comparison.</p></details>
+<section class="slide"><h2>What if the ambiguous events count as fixes?</h2>
+<p class="sub">Our sensitivity analysis compares the number of fixes under three ways of counting the same reviewed events.</p>
+<table><thead><tr><th>Counting rule</th><th class="num">S02 (score 5/10)</th><th class="num">S05 (score 8/10)</th></tr></thead><tbody>
+<tr><td>Observed: confirmed fixes only</td><td class="num"><b>0</b></td><td class="num">0</td></tr>
+<tr><td>What if we also count the backend stall?</td><td class="num"><b>1</b></td><td class="num">0</td></tr>
+<tr><td>What if we count all three ambiguous events?</td><td class="num"><b>3</b></td><td class="num">0</td></tr></tbody></table>
+<p class="case-note">The lower-scoring spec has more fixes only if we attribute at least one uncertain event to it. The two cases leave the relationship between quality and later fixes open.</p>
+<p class="foot">S02 and S05 follow-up reviews, 30 days each. The scenarios cover only the events each search found.<span class="page">5</span></p></section>
+<details><summary>Rehearsal cue · Ayman · 3:35–4:45</summary><p>Start with the signed reviews in the first row. The second row asks what would happen if we attributed the recurring stall to S02. A later fix addressed a backend cause, while S02 described frontend diagnostics. We kept that event ambiguous. The last row shows what happens if all three uncertain events count. S05 had no recorded ambiguous events to add. If asked about the midpoint plan, both confirmed counts were zero, which made the planned Spearman correlation undefined. Hand over to Victor for the dimension comparison.</p></details>
 
 <section class="slide"><h2>RQ2: Three dimensions changed together</h2>
 <p class="sub">Only one pair of scored profiles had follow-up evidence.</p>
