@@ -42,13 +42,14 @@ details{max-width:12.8in;background:white;margin:0 auto 16px;padding:10px 24px;c
 <details><summary>Rehearsal cue · Rayan · 1:30–2:20</summary><p>Acceptance criteria describe what must happen. Verification guidance says how a developer could check that it happens. Fourteen specifications had matching five-score profiles. The agreement statistic is descriptive because reviewers used AI and prior exposure is uncertain. Hand over to Ayman for the historical outcomes.</p></details>
 
 <section class="slide"><h2>RQ1: Three screens found zero confirmed fixes</h2>
-<p class="sub">S02 and S05 had team-reviewed outcomes. Codex screened S12 using the same attribution rules.</p>
+<p class="sub">The team reviewed S02 and S05. Codex screened S12 under the same rules.</p>
 <table><thead><tr><th>Case</th><th class="num">Quality / 10</th><th class="num">Confirmed fixes</th><th class="num">Ambiguous events</th></tr></thead><tbody>
 <tr><td>S02 · Stream diagnostics</td><td class="num">5</td><td class="num">0</td><td class="num"><b>3</b></td></tr>
 <tr><td>S05 · Mail transport</td><td class="num">8</td><td class="num">0</td><td class="num">0</td></tr>
-<tr><td>S12 · Selected-card auto-scroll</td><td class="num">10</td><td class="num">0</td><td class="num">0</td></tr></tbody></table>
-<div class="columns"><div class="part"><h3>One ambiguous S02 event</h3><p>A stream stall recurred. A later fix addressed the backend, while the original spec covered frontend diagnostics.</p></div>
-<div class="part"><h3>Why S17 has no count</h3><p>The dashboard shipped. We found no release that also fulfilled the scored time-window and filtering requirements.</p></div></div>
+<tr><td>S12 · Selected-card auto-scroll</td><td class="num">10</td><td class="num">0</td><td class="num">0</td></tr>
+<tr style="background:#e6edeb;color:#405960"><td>S17 · Usage dashboard (excluded)</td><td class="num">7</td><td class="num">—</td><td class="num">—</td></tr></tbody></table>
+<div class="columns" style="margin-top:.22in"><div class="part"><h3>One ambiguous S02 event</h3><p>A stream stall recurred. A later fix addressed the backend, while the original spec covered frontend diagnostics.</p></div>
+<div class="part"><h3>Why we excluded S17</h3><p>We couldn’t verify when the dashboard met both time-window and filtering requirements, so we had no start date for follow-up.</p></div></div>
 <p class="foot">Search coverage varied by case. S12 awaits human adjudication.<span class="page">4</span></p></section>
 <details><summary>Rehearsal cue · Ayman · 2:20–3:35</summary><p>In S02 ten coded commits gave six unrelated changes and four ambiguous rows. Two rows covered the same engine extension, so the event count is three. Third event: suppressing an upstream-pending warning when tool output was arriving. S05 had a larger public discussion screen. A mailing-service edit implemented encounter notifications under another specification. Its path alone would have pointed to the wrong feature. In S12 a redesign changed the selected card’s appearance. Its scrolling rules stayed intact. S17 had no eligible window.</p></details>
 
