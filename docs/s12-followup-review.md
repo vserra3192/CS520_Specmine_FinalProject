@@ -29,6 +29,8 @@ The [coding register](../annotations/s12_followup_codex.csv) gives a reason for 
 | [Flows plugin scrolling fix](https://github.com/BlackBeltTechnology/pi-agent-dashboard/commit/08564c237ba949ba84824c140325c594a0a5e712) | B. The scroll-related patch changes a plugin log. The card hunk changes a prompt indicator. Neither addresses the selected card moving after a session re-sort. |
 | [Folder workspaces](https://github.com/BlackBeltTechnology/pi-agent-dashboard/commit/d071436a058be37120fab2b7951d5a6264ad159b) | B. New workspace containers changed how folders were displayed. The patch leaves the selected-card scroll effect in place and describes a new grouping feature. |
 
+The [separate Codex recheck](../annotations/s12_followup_codex_notes.md) reproduced both inventories and retained the original decisions. It also examined PR 59, which changed selection on the file-diff route. Human adjudication remains pending.
+
 ## Reproduce or review
 
 Run the following from the project root with its Python environment. Use an upstream clone with history through the pinned December revision. The snapshot CSVs and coding register can be inspected offline.
