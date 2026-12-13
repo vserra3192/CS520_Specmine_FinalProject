@@ -1,0 +1,387 @@
+commit,parent_count,subject,feature_paths,signal_paths,message_signal
+3c7d113a10e187995d01dc86560d1fb204df2ff5,1,"feat(dashboard-plugin-skill): docs, archive, sync to main specs",,,0
+c57b9fa68ce91a753c3e56273f6a362fdc877cb3,1,openspec: add doctor-rich-output change,,,0
+ebbf1400c7a9506a3e9ce8b0340c2b7770a3318d,1,docs(openspec): note dependency on fix-extension-slash-commands-in-dashboard,,,0
+090a03571e3ab9890a69dc573c8aecd78bd9d540,1,feat(spawn-failure-diagnostics): classify and persist pi-spawn failures,packages/client/src/components/SessionList.tsx,,0
+0d7631dff247d628deedc15b6bd1a6d64621b6c8,1,fix(electron-windows): unblock first-run wizard on Windows ZIP install,,,0
+68ad076c3da84764d5f9d32e603b8a6eb7150482,1,docs(fix-windows-electron-zip-install): mark manual verification tasks done,,,0
+38dd75b665e398aca1a4c416cf6e32758d6c5002,1,fix(build-windows-zip): self-heal stale incomplete resources/node trees,,,0
+163430b232b7d2c3be918a88866d28e8d9d53e17,1,fix(build-windows-zip): regenerate offline cache when node tree refreshed,,,0
+574ca30dcbe7099c6159be231cf449cb6dfc3153,1,fix(bundle-offline-packages): clean up malformed warning string,,,0
+5ea2442063f043dbfac709c5fb9da670562dbffd,1,fix(build-windows-zip): replace nested minipass with v7+ npm-level copy,,,0
+1698678f1f67e179ab732bbd97a63f34d8d4fa6d,1,openspec: propose fix-uuid-rename-bug,,,0
+9dabaf9e3b38bd692d859de5ef67852debf77c60,1,docs(openspec): replace add-dashboard-plugin-skill with external-dashboard-plugins,,,0
+18dfe7503a1ef75ff416b749483492580013da60,1,docs(openspec): add inject-session-context-into-agent proposal,,,0
+7a7aa53ff73e7be153f4bf934cfdfe5be17628ce,1,docs(openspec): add jj-plugin-server-driven-flows proposal,,,0
+bb1f65abdb7cce30f6ae3e4a714dd62f8400a2e1,1,docs(openspec): add migrate-flows-content-slots proposal,,,0
+04be4bd4e804a22aa4f8064e9c5045564b05a4a4,1,docs(openspec): add replace-proposal-dialog-with-race-handling proposal,,,0
+86f790d9627f5938d92b398b774055ce5890503c,1,docs(openspec): add migrate-flows-jsx-to-slots; defer flows-plugin slot claims,,,0
+1457005d73a86fcb564f6960511fc7460a80fbec,1,feat(plugins): wire plugin registry into client shell,packages/client/src/components/SessionCard.tsx,,0
+aff92c6f20b1957a610006a14b89bdc2f2541ffe,1,feat(plugins): add flows-anthropic-bridge-plugin package,,,0
+ce69ebab56564569e84c543e27a49fc50e8cbed4,1,docs(openspec): fix unify-pi-core-into-package-queue against codebase,,,0
+c424949b4d8593eb64b3932464c2d8f5bf55267a,1,feat(openspec): add overlay-url-routing and spec-file-git-history-header proposals,,openspec/changes/overlay-url-routing/design.md;openspec/changes/overlay-url-routing/proposal.md;openspec/changes/overlay-url-routing/specs/url-routing/spec.md,0
+7d547af461a2961c9a320373afeb42cabb3d5e2c,1,fix(openspec): cold-boot openspec protocol — broadcast on initial poll + pending flag,packages/client/src/components/SessionList.tsx,,0
+3a6d39a9268dfd4dfe640d8ff5e1275f83b5313f,1,feat(provider-auth): bridge-pushed provider catalogue replaces hardcoded lists,,,0
+d19763b65f7e0a0a16f3d334a0a563bebea689e5,1,fix(provider-auth): exclude custom-registered providers from catalogue,,,0
+50f4609db8b5cc3ffef1113197cf4264c1321676,1,fix(provider-auth): use lastRegistered to exclude custom providers,,,0
+298297f589a0f8d56080cdc6c0a7342af6240d1f,1,"refactor(provider-auth): mark custom providers in catalogue, filter at consumer",,,0
+66ee82e9155bb737c2daf30abf0c99170c99066f,1,fix(terminals): half-height rendering on folder-terminals page,,openspec/changes/archive/2026-05-05-fix-terminal-half-height-dual-mount/design.md,0
+2fa373064300da4446fbac69e77a24bdb27291f1,1,feat(chat): render skill invocations as collapsible cards,,docs/file-index-client.md,0
+bcb91ff37d588eb5e5d114db043ec96c26c15f0b,1,docs(openspec): consolidate pi-modernization proposals into 2 changes,,,0
+1afc424a06ac32900d62ebedda28843dd024cfac,1,openspec: propose history-nav-only-when-empty,,,0
+a3afb7a36c02fd06113d1a9ff6cb101cc6d631c1,1,fix(spawn-watchdog): index by cwd unconditionally to handle pid mismatch,,,0
+1b8f08045da6ebd4299f2f1f0f2bf198c300e46b,1,fix(server): suppress live events during cold-subscribe paginated replay,,,0
+9a113ef316b94244413642120a15000bfe97466e,1,docs(openspec): propose RPC-shape probe filter in bridge event forwarder,,,0
+779ba0530e8decaf1f388fedb1753e5c32e7b922,1,Simplify electron bootstrap derived state (#18),,CHANGELOG.md,0
+cca7c539436760ebb3beec3e319c75d87fc827db,1,chore(release): v0.5.0,,,0
+5c7bb3d31ec830acbea7d5d25279bd6b51df876c,1,chore(offline-bundle): surface spawnSync error/status/signal on npm install failure,,,0
+07e76d149ab96c756e876529ca528f163a45fdaa,1,fix(ci): unblock Windows release builds (arm64 cross-build + x64 forge make),,,0
+534cc1e1ad9d14a56f52a8759cd482ea0c9bc9cb,1,chore(site): sync latest-release.json to v0.5.0,,,0
+c25ca717785060cffe06374c2fbeb37badbc3ded,1,docs: remove broken Windows portable .exe from README + site,,,0
+6ebd5fc324a465cbb883b8973dcbdc04343d652e,1,openspec: propose fix-windows-portable-exe,,,0
+531a4c3ceddfd7581b543074d2bbeab6a0f6ff0d,1,docs(readme): add screenshots section with overview/session/settings shots,,,0
+b6d048f4c08a85fb6ac81fa5241ca976d24eb619,1,docs(readme): punchier headline,,,0
+1833c12cf59ab248d53c655673c6220d292a3c5f,1,fix(provider-auth): race-free `custom` flag in registerEntry,,,0
+6cea2cd8daf5ddec1477ecae8ff0049311a8b661,1,fix(provider-auth): suppress spurious `models_refreshed` broadcasts,,,0
+abc70f97398d2d84d45f987c46422d6b9f975302,1,fix(retry): synthesize provider auto_retry events + persistent abort + retry banner,packages/client/src/components/SessionCard.tsx;packages/client/src/components/SessionList.tsx,,0
+d3c69bca72053c1c32a3cf87ed41ea4243292604,1,chore(openspec): archive fix-provider-retry-infinite-loop + sync specs,,,0
+6ab2ed36f3794b87a7b66caa926fa5f0664e61c1,1,fix(retry-button): re-send last user prompt instead of broken resume,,,0
+4ce03e92b566e622eefc18125a9cfa91bbb7e9e0,1,fix(provider-auth): drop models_refreshed broadcast — per-session models_list is self-healing,,,0
+7d125fcf9714fedef3a0325c06b28e4b1f6460bb,1,"feat(spawn): correlation token + three-tier registry link, degrade-on-empty-fork",,,0
+b96ac536822129e17ced01968384d487fc7f82cd,1,fix(client): move Toast tray to top-right with dismiss button,,,0
+10b5d48a411fba692f77943522f4b8eff7b2de84,1,feat(dashboard): add what's-new panel with breaking-change detection,,,0
+6c9170a1ad49521dff209e225df637fbe20ecd81,1,fix(server): use npm install --latest for pi-core cross-minor updates,,,0
+11f304b46b294eeb8eaf39909f8968fbc2f8506d,1,feat(dashboard): improve pi update detection with pi.dev wiring,,,0
+647c0d6d11658156b6fb207c9684b0323a20a4fb,1,fix(server): support upstream jiti resolution paths,,,0
+460d92ff09632c5f886b499d2d23774138202101,1,feat(server): read pi changelog from GitHub with offline fallback,,,0
+32d28e2c1e019ed2eff58ea3308e7b16ae4161a5,1,chore(openspec): bundle pi-update-flow rollup into single archive entry,,,0
+c12334172925073a75e72621c75878d3fa58dd48,1,"feat(pi-fork): migrate primary pi package to @earendil-works, drop @oh-my-pi",,,0
+66a84fa4db0ad35932902a81fdf5c55ce2f7a3c6,1,chore(pi-fork): consolidate version pins on @earendil-works@0.74.0,,,0
+b04e028318ab988b3cb416cb41ab653ef182f964,1,chore: sync package-lock with @earendil-works/pi-tui deps,,,0
+89860843f712a0f45e5912a2daca73a68dea3c25,1,fix: drop references to unlanded model-proxy and openspec-group code,,,0
+e01353df5d86da75f335f07892449d119cefec07,1,pi-agent: Fix CI typecheck errors in worktree,,,0
+d69ed3cb62adc7013f04b269bdb554c187937fe5,1,test: align fixtures with @earendil-works pi-fork (drop @oh-my-pi),,,0
+99d8a74e59a33393fb4830b659c65badad3375fc,1,chore(release): v0.5.1,,,0
+d11f3ad26896b96fece70488fe165a54e0cd7a51,1,chore(site): sync latest-release.json to v0.5.1,,,0
+f6b30a11fd785d89f6c2c8a0f12feaee7103ab1f,1,docs: fix macOS first-run unblocking instructions,,,0
+1a855190fc1fe0ec008587642d2310d5bff4304b,1,feat(model-proxy): add dashboard model proxy /v1/* with API-key auth,,,0
+c52fdb2f457e2817e512a6f8abcd31b16ef890d9,1,chore: migrate pi fork to @earendil-works/pi-coding-agent,,,0
+211a96da22386d937d37bdbaef36a1c3f65b8bb2,1,docs(openspec): align unify-server-launch-ts-loader with develop branch state,,,0
+0e89570016b9917399d6cf16522a5efa8f1cfc52,1,openspec(refresh): replace-tsx-with-jiti scoped to bin entry,,,0
+94fbc3409406e2fec43194f812d3069e4a813871,1,chore(plugins): gitignore TS build artifacts in jj/flows-anthropic-bridge,,,0
+93f225417ebbfa1abdfb2eb0fbef90d8bb2247fd,1,test(electron): align jiti fallback probe with @mariozechner/jiti,,,0
+28777d2aa5c967f9ecdf90796072e5db84986b4c,1,openspec(archive): add-dashboard-model-proxy → archive/2026-05-08,,,0
+61fe3516873352b9b5090c87c50ae006397d94d4,1,openspec(archive): add-openspec-change-grouping → archive/2026-05-08,packages/client/src/components/SessionCard.tsx;packages/client/src/components/SessionList.tsx,,0
+5fe7d665cade0dc9ba96e7146df8632cb068cf01,1,fix: include server/scripts in npm publish for postinstall (#20),,,0
+ad659da08e1fae22b6caab0739cffa2627fb6e4d,1,"openspec: archive spawn-correlation-token, sync specs",,,0
+f11686d648a79ea792e17050f7ef5e565093cd83,1,feat(folder-openspec): lifecycle icons on linked-session pills,packages/client/src/components/SessionList.tsx,,0
+2da245ee9aa1c9611cd4f6be499b2e17b8e2c4d9,1,feat(honcho-plugin): ship dashboard plugin v0.5,,,0
+4b09825b89d0e1fea99dcf332a6c4e25883cabe1,1,"feat(ui): redesign session-card and folder-header — subcards, gutter drag handle, status icon",packages/client/src/components/SessionCard.tsx;packages/client/src/components/SessionList.tsx,,0
+e59dd6009897aabd1126ab9b271d1fdba80453c5,1,feat(honcho-plugin): finalize tasks 10.2 / 10.3 / 10.6,,,0
+c2bda29c7394f642fd46731b8bd34d57f7e7f3e6,1,openspec(archive): fix-fork-empty-session-silent-timeout → archive/2026-05-09,,,0
+3df3e414d3b5c85cf10a2d3e1e7dda18fa029afe,1,chore: gitignore openspec/groups/groups.json (per-user state),,,0
+7ff5e8220af86f2619334fd9c2b607139de3764a,1,test: register packages/honcho-plugin in vitest workspaces,,,0
+ae59eed586dc06f0b180b058b773c9249bd58f92,1,ui(AgentCardShell): blend secondary+tertiary bg for unselected cards,,,0
+4c92c7733a21ae3cf7e99a982650b8f037784cdd,1,docs(openspec): move honcho slot reroute task to honcho-dashboard-plugin §11,,,0
+a12c312104a5d4ab86065554815e3a756caacf3c,1,chore(openspec): archive redesign-session-card-subcards + sync specs,,,0
+2d4f0b3520d992b60f355495e58a83a7f3c6f0f8,1,"fix(ci): repair 10 TypeScript errors across openspec-grouping, model-proxy, settings",,,0
+a8b014d58455f7580648e3e3a75d74ce346751eb,1,chore(openspec): archive electron-wizard-smart-detection,,,0
+e216b728ffee78fbb377d8b2afd8fb955c6b021a,1,fix(tests): align recommended count with pi-memory-honcho; route honcho compose spawn through platform/exec,,,0
+02955ac3ffe0dc86f87b3c5b308cd905330d72f6,1,chore(openspec): archive register-build-time-tools,,,0
+da39904bd9159717b9d219513823f93fbc905cb4,1,docs(openspec): close 14 gaps in unify-server-launch-ts-loader,,,0
+3c89d7363bedc76378f6ea207478aa27fe18fad2,1,openspec(replace-tsx-with-jiti): extend scope to fully extrude tsx,,,0
+32b932b609d9ab3ca53b6009e14759f05e47a31c,1,feat(extension): unify : ↔ - punctuation aliases in slash command expander,,,0
+e0c60fa8c13fb448ff106866981807296b8d453e,1,fix(release): regenerate package-lock.json in prepare job,,,0
+0446bf8267d9c7f1c25cb63409715bb4d91cb197,1,feat(server-launch): unify server launch via launchDashboardServer,,,0
+e8ebb95ce644bc62240bf09befd93e9b73937340,1,fix(extension): route typed slash commands through pi.dispatchCommand,,,0
+12fd716b9245633af265f07c8839460fbe48c21c,1,openspec(add-rpc-stdin-dispatch-with-keeper-sidecar): scaffold proposal,,,0
+92f00f6679b2542ad3d06884127654a8e54f2f1b,1,build(electron): centralize bundled Node version in _node-version.sh,,,0
+a1ebc0547e9054aef18737fddcadb4aacb642e3d,1,feat(server): jiti-only bin wrapper + repoint bin.pi-dashboard,,,0
+97eef906363db97b4b2d177d9b6c6d8c0617ea52,1,docs(openspec): propose route-frontend-openspec-to-skills,,,0
+c46048785bb2d7867bdeed3c425e4aa8db0935e3,1,feat: extrude tsx from runtime + bootstrap,,,0
+1a4eeeb7cb04db53ca3ddccd083327fdea3e5143,1,docs(openspec): add add-plugin-activation-ui change proposal,,,0
+53b31db4a14b8727fad244ad18de8dc8da95dd03,1,chore: wire openspec change-grouping store into server,,,0
+b913b2bf6b1640ae231ae14a038d6678240efe69,1,chore(openspec): remove archived unify-server-launch-ts-loader from active,,,0
+36f9e9941638d9fdf432d23b194cde800d013d78,1,feat(folder-openspec): show session status + selection on linked-session pills,packages/client/src/components/SessionCard.tsx;packages/client/src/components/SessionList.tsx,,0
+3b30a57e8bd77ef08da30e86f980e59b47162e67,1,fix(server): add process-level crash safety net,,,0
+03561d10a9fcc9a2c61fbd2885718c806ad86b92,1,fix(client): restore mdiConsoleLine import + add chrome ErrorBoundary,packages/client/src/components/SessionCard.tsx,,0
+1ace4bc5ea6dcccb06c85dfb5cad23373cc2d9e8,1,feat(client): status-tinted capsule rail + icon chip on session card gutter,packages/client/src/components/SessionCard.tsx,,0
+f9ec7277199d945f56373727836141f9e58d9267,1,chore(skills): add jj-uncommit-to-working-copy,,,0
+0a96297c16b05657f802246c9fd8bd29cf76dfb3,1,chore(server): tidy pi-dashboard.mjs comments + use process.stderr.write,,,0
+3b910ec433798da5b3c859e5ea0cfed40419d870,1,openspec(archive): fix-server-crash-resilience + replace-tsx-with-jiti → archive/2026-05-10,,,0
+e18c0b8d9d48765abf12a86267a667dfe85505f4,1,openspec(archive): wire-plugin-registry-into-shell → archive/2026-05-10,,,0
+7deece434fc5b7849c7729d5ee722c6396451a0a,1,chore(openspec): archive consolidate-platform-handlers,,,0
+42eb78395c11088a2b45d781e86333f18edb35df,1,openspec(archive): merge-windows-integration-linear → archive/2026-05-10,,,0
+aff519528c05e5f49c94d487ade0e6235a56d3d1,1,fix(ui): light-mode pill contrast + jj workspace icon,,,0
+853340830d632b03d3eef1b373f82096b54cea7b,1,openspec: add electron-platform-extraction change,,,0
+25916a80702b63a57e35bc5089fac35d23710221,1,chore(openspec): archive simplify-electron-bootstrap-derived-state,,,0
+81718d68d64bf5f161c1380c0a4c33af8408f944,1,"honcho-plugin: e2e fixture, DELETE-merge fix, archive change",,,0
+ce014467042b6890d4d422722b61ed5ec197bd09,1,feat(honcho-plugin): auto-mint pi-proxy key for integrated /v1/* proxy,,,0
+642eb21cc49185ec139a1f22a7596d17d66f265e,1,openspec: add honcho-remint-proxy-key change,,,0
+6d3266d464b5eaa82134d5f63bc4073daff0a553,1,openspec: add honcho-card-fullscreen-dialogs change,,,0
+600f3cd67f0e8b54ef81410d362b8c5862bb24e7,1,chore(openspec): archive npm-trusted-publishing (obsolete),,,0
+89f1ca259fad354d2827d7a9c65c6ac414ea18dd,1,test: fix vitest 4 + fastify 5 type errors in test files,,,0
+158019ab6d781e2a0fb642eafb02a9a5992d7262,1,chore(openspec): archive session-card-attached-change-link as obsolete,,openspec/changes/archive/2026-05-10-session-card-attached-change-link/design.md;openspec/changes/archive/2026-05-10-session-card-attached-change-link/tasks.md;openspec/changes/session-card-attached-change-link/design.md;openspec/changes/session-card-attached-change-link/tasks.md,0
+29bccedc089b96468664ba971898036681adda4c,1,fix(test): remove flaky exit-code assertion in pi-dashboard bin wrapper test,,,0
+659b34327870ee1ff2e7979f62845e33d37fa92b,1,chore: share openspec/groups/groups.json across team,,,0
+4eebe6c45904c0367c4bb7832941a6d600907b66,1,test: bump pi-dashboard wrapper test timeout to 60s,,,0
+1b3d7b727d03320c2ca2660d5db884422a1da510,1,fix(client): hide empty FLOWS subcard in SessionCard,packages/client/src/components/SessionCard.tsx,,0
+e2cd03b3e6108b60f6df46b056a23498afb693b3,1,"feat(server,extension): RPC keeper sidecar for headless extension slash dispatch",,,0
+47b8865c3467b199c7ff6e237ba939e0a2dc2a82,1,openspec: split Phase-3 pi-flows adoption out of extension-ui-system,,,0
+b67c23df7e83209fa6884f820bafa1de0ab98e6c,1,openspec: add fix-electron-auto-update-pipeline proposal,,,0
+1c016c97bca83599a5943b14205cea83ad6a1712,1,pi-agents: add read-only Explore agent,,,0
+4a54e9cbbbd45e199211e8be18ba95f850f48c94,1,feat(server): tunnel watchdog with live-tunable settings UI,,,0
+ab7116216c3cc2e0aa4a144fd0ba6396d5aeb77a,1,feat(bootstrap): detect + one-click cleanup of legacy @mariozechner/pi-coding-agent,,,0
+5514c385fc5808b547e5f7096968246adcd26522,1,feat: auto-hide empty session subcards (OPENSPEC + MEMORY),packages/client/src/components/SessionCard.tsx;packages/client/src/components/SessionList.tsx,,0
+94b672dcf5ac0e3e207777abb045e043a846e68a,1,fix(types): backfill `enabled` field in OpenSpec config typings,,,0
+4fa524d4125c717122b81907f9c0691c0d091421,1,feat(plugin-runtime): slot-keyed `ClaimEntry<S>` typing,,,0
+843013ec79edf22cbccf87a361b1da6a98f59b42,1,fix(server): narrow buildOpenSpecConnectSnapshot return type,,,0
+31312b78323bbb8418f21c93f96fc4ab372e3830,1,fix(server): route legacy-pi-cleanup execSync through platform/exec,,,0
+1e26476691ed7eab6936a36c0d39fd4a51d55363,1,chore(release): v0.5.2,,,0
+0aa40b43a0d57620a2f6f5c20844f890313cb7be,1,fix(ci): declare missing tsx devDependency for publish workflow,,,0
+f22728f095e8396a8c08a8b9a9dfdb808f8249e0,1,chore(release): v0.5.3,,,0
+0faeb9b088040cfa57a220bc696eebb17d3d7452,1,docs(changelog): fold 0.5.2 content into 0.5.3,,,0
+f310d856c8a1f6d5479d74cd8203daca46537958,1,feat(plugin-runtime): emit manifest predicates + harden sync-versions,,,0
+a2b71bae80bc7834ab967b2c5ae3c99478335126,1,docs(openspec): renumber layers and split client-utils into two packages,,,0
+35adf3e1daa524b1da8e0b4f59613e447edf4b87,1,feat(client-utils): extract shared client utilities into a workspace package,,packages/client-utils/src/SearchableSelectDialog.tsx;packages/client/src/components/SearchableSelectDialog.tsx,0
+cf3e9549bba1ca30beeda424172ef27954506406,1,"docs(openspec): add add-plugin-ui-primitive-registry, supersede complete-flows-plugin-migration",,,0
+3530d4aa74dcfd87d390e1aa2f487fe2b76f9401,1,feat(plugin-runtime): add UI primitive registry — contracts + runtime + tests,,,0
+7a74b867c70cd3402fc99c065f2b5cbe9664cad6,1,"feat(plugin-runtime): wire dashboard registry, migrate flows-plugin, lint",,,0
+e06d9c645970c381a6bb1bddc9ca0fac520c0502,1,feat(plugin-runtime): useSessionEvents hook + content-view route field,,,0
+ab846329a38527a1bf75796f295ac2cf13685f96,1,feat(flows-plugin): plugin-internal session-state and UI-state hooks,,,0
+1315d8b3321aaa5e00db1c501c6af2d9a9bc69e0,1,feat(flows-plugin): slot-claim wrappers for 7 components + 4 command routes,,,0
+f6b562316888a1d12a0094108c1c8e78a4d1681b,1,feat(flows-plugin): populate manifest + delete all flow code from shell,packages/client/src/components/SessionCard.tsx;packages/client/src/components/SessionList.tsx,,0
+a99fe955bc6e71472349504c808846b98ab8946b,1,test(shared): add no-flow-references-in-shell repo-lint,,,0
+a527fbd1bf3c6b700a48fdd29dc902236bfb88a3,1,"revert(plugin-runtime): walk back content-view route field, use predicate",,,0
+c81fd2a4cc992173db63a8a62cb8cad5c000e0f3,1,feat(flows-plugin): predicate-based content-view activation,,,0
+616cd3f8fb9b5e90f5d896d07a5630476698f052,1,openspec(archive): pluginize-flows-via-registry + add-plugin-ui-primitive-registry,,,0
+6465a4a6bb3bb2a56a6305c0820051fee89fe684,1,openspec(delete): three superseded flow-migration changes,,,0
+eac03cfaa45de0b2af8658e3ad878a9aae101bb5,1,fix(extension): retry banner stuck on usage-limit errors,,,0
+b01d1ad11fa398d564a827f00d676afe0116bb7c,1,openspec: propose fix-zed-editor-detection,,,0
+439b67903d605357e4fed37e29b6feec4fafa317,1,openspec: propose surface-mid-turn-prompt-queue,,,0
+5c14e8c8b5dcba72137288f4535c97048840f97d,1,openspec: propose rebase-flows-track-onto-develop,,,0
+864dfce1f8a17e6dd438a91139a31ec939d3652a,1,openspec(rebase-flows-track-onto-develop): tick section 1 pre-rebase safety,,,0
+7d857f923a59c4147bb29a7e026edcecc7842ec9,1,fix(post-rebase): type errors + test fixtures from rebase merge,,,0
+a07b66e7c87f187c6c7c9e434217278eda5bbe6c,1,feat(plugin-intent-protocol): server-driven intent rendering — full implementation,,,0
+49f5ead421ed707f2873f4f22291af27c7b15477,1,openspec(archive): adopt-server-driven-intent-rendering,,,0
+fa66e6fd63bcdfd7f68dce0f53ada1c748f636b1,1,"fix(post-rebase): bump client-utils to 0.5.3, sync inter-package dep, regen lockfile",,,0
+1e35cc2f6a057c98f9d35b362333b4d6d3e44350,1,feat(flows-plugin): dedicated FLOWS subcard via session-card-flows slot,packages/client/src/components/SessionCard.tsx,,0
+379ebed329516da2ae6951a5c35d64bc2a61b212,1,fix(electron): pick real Node binary for server spawn,,,0
+12f7e641098c947676a59b658767e7dd94f1e4c4,1,fix(server): clear resuming flag on oldSessionId after auto-resume,,,0
+058ac3902b980984a6f0cebfa440f55db5a58643,1,spec: fix-flows-anthropic-bridge-resolution change proposal,,,0
+e4bf279dc81759fdba65bd0199ad3e38e551764e,1,"wip(fix-pi-flows-end-to-end): roles via settings-section, plugin staleness, bridge dual-write",,,0
+09dad5548942402be32bcb54afbec43a5fc40307,1,feat(plugins): add ui:popover primitive + ui:model-selector primitive,,,0
+f5af680e4bfc8d2e253cceafde98c9819ace65de,1,chore(openspec): archive overlay-url-routing change,,openspec/changes/archive/2026-05-12-overlay-url-routing/design.md;openspec/changes/archive/2026-05-12-overlay-url-routing/proposal.md;openspec/changes/archive/2026-05-12-overlay-url-routing/specs/url-routing/spec.md;openspec/changes/archive/2026-05-12-overlay-url-routing/tasks.md;openspec/changes/overlay-url-routing/design.md;openspec/changes/overlay-url-routing/proposal.md;openspec/changes/overlay-url-routing/specs/url-routing/spec.md,0
+1ab447d658877a79125b0b938030cfabfb9df82e,1,feat(client): URL-routed overlays (overlay-url-routing),,openspec/specs/url-routing/spec.md;packages/client/src/lib/desktop-back.ts;packages/client/src/lib/history-back.ts,0
+8650bebf07a79c58044b837d678b5394f7b33675,1,chore(openspec): archive fix-pi-flows-end-to-end + sync 5 delta specs,,,0
+d8763fe08cc4f5602dddc89af3a27022c3b0e2da,1,chore: gitignore stale plugin build outputs + .pi/flows runtime data,,docs/architecture.md,0
+03f872607b878ac4e9e7f3fd942eeeb08c473fb1,1,fix(electron): cascade of extracted-source startup failures,,,0
+e497092c978b87810e28502a7f67bf1a4933d0ae,1,feat(shared): add-shared-pi-package-resolver,,,0
+4d543e55b0c6d1b05bf85cd4fc6fbb586de3622d,1,feat(openspec-buttons): route frontend buttons to skills (tasks 1.1-1.7),,,0
+32612c229536ed7ad4e967ae214c7f5cda87a04f,1,feat: bridge-owned mid-turn prompt queue,packages/client/src/components/SessionCard.tsx,,0
+bd47fcc1dab576c0d84eda098da5291acc22a857,1,test(openspec-buttons): update test fixtures to skill: form (tasks 2.1-2.4),,,0
+bc750a299015c1dacfecf9f80cb2b355d83c2947,1,fix(queue): abort clears the bridge queue so Stop genuinely stops,,,0
+d3e86f24e5377a18769a4aa69e9b26abc83ad208,1,fix(queue): clear pendingPrompt on abort and force_kill,,,0
+d071436a058be37120fab2b7951d5a6264ad159b,1,"feat(sidebar): folder-workspaces — named, collapsible containers grouping folders",packages/client/src/components/SessionList.tsx,,0
+9c9546229ad00560c86419e51b0616947dd68614,1,fix(queue): clear pendingPrompt on Clear-all and per-chip remove,,,0
+29e41b409ba1860a522c9b4e280e5a606dcc442c,1,feat(roles): defer persistence behind explicit Save / Reload,,,0
+246c4f746c0a561af4f5dd241a1240131ead669f,1,chore(deps): align dashboard source with @earendil-works/* scope migration,,,0
+0fe8d577891554399293b9fff14a2b8ef579bcca,1,docs: align with @earendil-works/* scope migration,,,0
+7acff4b87449cef009b89d368e78bea88897b573,1,fix(electron): skip nodejs#58515-affected bundled Node; scan disk for system Node,,,0
+37e1cd9af8f407fd6735d521620e3f78b3e8ace2,1,docs(openspec): proposal fix-stale-bundled-server-cache,,,0
+fe2b4722dadc40f300b63095e2b20fc09926983d,1,docs(openspec): proposal fix-darwin-dmg-maker-macos-alias,,,0
+270db05e4d309658c80c15444ab5e06a6296d636,1,fix(client): remove broken subagent inspector / popout references,,,0
+0c5735d179a5f9331370cc6efa2fa8dedbfd0369,1,"feat(workspaces): align rename UX with sessions, add pin-folder button on workspace header",packages/client/src/components/SessionList.tsx,,0
+48f560576ceb7e6060898ccb95f3295b49bc21f1,1,"feat(subagent-inspector): WIP — inline expand, popout route, timeline view",,,0
+3540af3c5436fd6e92a9e82cf1775bf40c034a4d,1,refactor(subagent-inspector): WIP — extract inspector into subagents-plugin,,,0
+0a3478e743904cfa5d76ad81eb56ba4d92139a1e,1,feat(add-plugin-activation-ui): implement Plugins tab + requirements + dep graph,,,0
+fc44fdfbbbd88838908abca130e671b57e4f120f,1,"openspec: drop 3 ungrouped, unstarted proposals",,,0
+b6c17f60faffa8610fe7b4004ff2d466462c04c2,1,test(electron): refresh stale test mocks (fix-stale-electron-test-mocks),,,0
+21ea68a165200cdab067e1a1cfabc2ea700652ec,1,fix(electron): cold-launch probe cascade (4 bugs),,,0
+a0cc5aa1e45e4084d8f1d6d844539309cdb04e91,1,docs(openspec): add add-steering-message proposal,,,0
+a4713908538734ef130c965f75ba7149aef78d8f,1,docs(openspec): add test tasks to add-steering-message,,,0
+71d757463f5dccf437c207b1353ab7eaf7551f61,1,docs(openspec): add specs and design for add-steering-message,,,0
+8a7b77e4ee7286a2f07518a6629e913a0b63723d,1,feat: add steering message delivery mode support,,,0
+707459003de1ca00a4c1323c9c15fc41a51a0c22,1,docs(openspec): mark completed tasks in add-steering-message,,,0
+172ca97290e20441491d926c759bf024679fae9a,1,test: add client tests for steering delivery mode,,,0
+45970b19e5efd020438dfb7fdff4c30a6ee47199,1,fix(server): forward delivery field on send_prompt to bridge,,,0
+ecaae8149c212242566ce44188700b8bf2549e17,1,test(server): verify delivery field forwarding in handleSendPrompt,,,0
+5e9612fde5ed5dc641ad5fe9ca7d698f0b6b7959,1,fix: resolve CI type-check failures in tests and source,,,0
+88ac9f0a2cfdeb06a6c8c5b7d3374a05ca2f3880,2,Merge pull request #27 from lanquarden/feat/add-steering-message,,,0
+136ec9ca5f90a87e144d7921d6752f1cb2622f58,1,fix(bridge): keep session model on resume/fork; apply default only for new sessions,,,0
+fa51f1ba74c4e2f4aab31b4e0b8554375ea5bb80,1,openspec(add-subagent-inspector): add reducer backfill section,,,0
+b1123abdcac8b120b837035c8e775e859fb3e049,1,openspec(route-frontend-openspec-to-skills): archive change + materialize spec,,,0
+7171d507d4481b5948dd87559ffd49df0c4d2955,1,test(extension): task 4.4 deliverAs propagation + fix slash-fallback delivery drop,,,0
+16b56f5fb622ab6117f79a0309820076d8562e42,1,openspec(add-steering-message): archive + sync mid-turn-prompt-queue spec,,,0
+e2d3ae9b8460bc5305a97013f6a2887cb4a79b57,1,openspec(fix-resume-keeps-session-model): archive change + sync delta,,,0
+2c673c5e7db1fb2659414d037267d02befe51ddc,1,fix(bootstrap): harvest 6 survivor fixes from new_bootstap_mess WIP,,,0
+c0cae13fca1386b90c227e656845d7fc628e8170,1,fix(ci): migrate execFileSync to platform/exec wrapper + on-disk paths in bridge-conflict tests,,,0
+be13aac898b70e64097c6e9634c468d016d8af47,1,feat: add standard favicon and Windows tile metadata for tab icon support (#29),,,0
+1dace3b1b41aea72b710fce35a695382ae9295c7,1,feat: add buildDocumentTitle() for window titles with session-aware formatting (#24),,,0
+c6b0cd823d77f37b1c7a6ce9cc3cd017389cee88,1,feat(subagents-plugin): rename producer cross-refs to pi-dashboard-subagents,,,0
+0375da1bb1a75093f9a389f61f239960de18d0ee,1,"feat(queue): pi-mirrored shadow queues, multi-entry follow-up, inline-chat steering",packages/client/src/components/SessionCard.tsx,,0
+820bb294c18722e7af969c40a2a24550da3b1289,1,fix(slash-dispatch): Path D emits error feedback instead of silent fallthrough to sendUserMessage (#30),,,0
+6c1ecac1d414d3063e567f26c39568c7b8b220b5,1,openspec(add-subagent-inspector): expand scope — adopt pi-dashboard-subagents producer,,,0
+a56aae4433fc4fe508ab7a116b910c24624a4bf0,1,"feat(add-subagent-inspector): §13 §14 §15 — adopt producer, remove tintinweb, surface agentMdPath",,,0
+df8895e49d959524db041d41d8edd3bda167f082,1,feat(add-subagent-inspector): §12 — reducer backfill from tool_execution_end,,,0
+b911b1c56b52355b0c64a91befcbd68288c57c83,1,feat(add-subagent-inspector): §7 — App.tsx route + toolContext wiring,,,0
+a0abe94a88bde21f6e8ddc4e47d950bfc7149595,1,feat(add-subagent-inspector): §16 — settings section (canonical plugin-settings flow),,,0
+73167184115ad8fd2b1b75986dab91fc57b1ba14,1,openspec(add-subagent-inspector): mark §10.3 done (superseded by §14),,,0
+83104105cc8bf98879e12bd9f30b99451e52f790,1,feat(extract-minimal-chat-view): extract MinimalChatView into client-utils,,,0
+d1afa1d8a6b329463ce3e6d507e55cbd242bcfe6,1,feat(route-flow-asks-to-upper-slot): route flow ask_user prompts to FlowDashboard slot,,,0
+e7f1e4bc0ab99ecd8378daec98ab24abcbc5789c,1,feat(add-flow-agent-popout): plugin-owned overlay routes via shell-overlay-route slot,,openspec/changes/archive/2026-05-21-add-flow-agent-popout/specs/url-routing/spec.md;openspec/specs/url-routing/spec.md,0
+08564c237ba949ba84824c140325c594a0a5e712,1,feat(fix-flows-plugin-polish): visual polish + architect parity + scroll fixes,packages/client/src/components/SessionCard.tsx,packages/flows-plugin/src/client/FlowArchitect.tsx,0
+279f25f01fcf0de82184ceec122333b7a0d31553,1,fix(cli): stop clobbering ToolResolver-augmented PATH in cmdStart,,,0
+9c1a39bfd5df5cee38444545b88981d19cbc6819,1,"fix: set project-specific document title on folder routes (editor, terminals, etc.)",,,0
+795655958d60b9b6c3274832d52994b6bbdb8375,1,feat(reset-shadow-queues-on-shutdown): clear queues + restore to editor on Stop,,,0
+8989b93c574646fb4307b0f8daf293db0e22a84e,1,openspec: scaffold add-internal-monaco-editor-pane proposal,,,0
+13f98be6ea7c0db8c1a6815e1f0f661384f9cff6,1,openspec: scaffold unify-tool-renderer-code-font-size proposal,,,0
+8d8d929fa86feb99808b513cb26760b59604b179,1,skills(jj-workspace): cross-platform reattach-head helper + risk docs,,,0
+890aec07c66aa4420dbfc7f62eb3b4bef00762de,1,feat(spawn-correlation): proposal — fix CLI-session source-stamp mis-attribution,,,0
+0dfd07b3093995e47ff62932fd64941f7ce694b2,1,openspec: proposal — add-ask-user-input-multiline-paste,,,0
+be56f0681daf73208124539504e41d6e052e89cd,1,fix(bridge/source-detector): TUI session can't be 'dashboard' regardless of stale .meta.json tag,,,0
+388901da9464f1e36e125456def95065fca361ef,1,ci: add ci-electron dispatch workflow (registration on develop),,,0
+ffb0a1f7b5b2f8c1bb74402cf9de9d19fa5a4500,1,fix(ci-electron): sync _electron-build.yml fix to develop marker,,,0
+bca8c42f9c7b4d594590683e3a23c1f195d7f4f0,1,fix(ci-electron): bind row to $r in jq select to avoid 'Cannot index array' error,,,0
+e5c77502092948b1863085da70270e998595d77c,1,fix(ci-electron): sync cross-deps + regenerate lockfile (sync to develop marker),,,0
+b4bf5a965d4133d9bb85bcf96c259bef06c1929e,1,fix(ci-electron): --ignore-scripts on npm version + diagnostic (sync to develop marker),,,0
+b8f5b6c12d9538d111e9fe59f815fc1a3aa77226,1,fix(ci-electron): use npm pkg set instead of npm version (sync to develop marker),,,0
+59341f72b15ba9fc17b7894f9fdc9496ff5e948c,1,fix(ci-electron): remove vestigial bundle steps for deleted scripts (sync to develop marker),,,0
+e4e6398961cf1685e6898903e019143c9163b842,1,docs(openspec): scaffold wire-tool-renderer-slot and add-context-mode-plugin,,,0
+e41cd7bd6c140ded59a729b00858e0438228fa1a,1,feat(skills/implement): add disciplined-implementation skill,,,0
+fe88f781de5003fb8859a816cdbaaf234a72a717,1,feat(skills/debug-dashboard): add system + UI debug triage skill,,,0
+1d692d0198689a760207a5dc80a3c316d4a4df9b,1,feat(skills/ci-troubleshoot): add CI failure triage skill,,,0
+eeb7466d23c77fea1f6d5a3f468781bed5131908,1,fix(client): reconcile types between shell and dashboard-plugin-runtime,,,0
+8df7e312b20bfe578d6c05a84ac676a43b945b3e,1,test(client): align AgentToolRenderer + MinimalChatView assertions with fix-flows-plugin-polish,,,0
+eaa1e4388e17bb1b17b42e8b650def7fd8cf9de6,1,docs(openspec): add add-worktree-spawn-dialog proposal,,,0
+2c6ece524dd08ecc445d5243f94ed5d2e06b61d8,1,docs(openspec): add tighten-process-list-ux proposal,,,0
+b3f5558355ca4f7a54c66b8ff648a40fd1376d30,2,merge(develop): combine add-worktree-spawn-dialog + tighten-process-list-ux proposals,,,0
+9d3edad663e5abcc9d2c0fb03bc2cb79016e0fd4,1,robertcsakany,,openspec/changes/add-wizard-launch-progress-log/proposal.md;openspec/changes/archive/2026-05-24-add-startup-recovery-server/specs/server-startup-recovery/spec.md;openspec/specs/server-startup-recovery/spec.md,0
+057a3e0a6d8ad3a5b61c56f209b4552b687c6327,2,merge(develop): incorporate origin update (eliminate-electron-runtime-install PR merge),,openspec/changes/add-wizard-launch-progress-log/proposal.md;openspec/changes/archive/2026-05-24-add-startup-recovery-server/specs/server-startup-recovery/spec.md;openspec/specs/server-startup-recovery/spec.md,0
+f3daf2a911bfbadb903f85c16c0ab9ab3a54af64,1,chore(release): v0.5.4,,,0
+561771829e786a7fbc699d6710f6043ea443d93e,1,chore(site): sync latest-release.json to v0.5.4,,,0
+81d5a04315da6ab846de3031cf8b0624f1bcc15d,1,robertcsakany,,,0
+90bc3991994becb763d2408479ed7db7acaf54f2,1,openspec(groups): add small-change group; reassign groups,,,0
+71fec3be00fec2c328d17cab7723d21c885153b9,1,docs(openspec): archive add-ci-electron-on-demand-build,,,0
+d904dffe3757c51d5e00e9c6ce29cc40632317e6,1,chore(openspec): archive fix-ci-electron-runnable-bundles,,,0
+67b3f00cbc648805056af4614fc092c474deae04,1,chore(openspec): archive eliminate-electron-runtime-install (shipped in v0.5.4),,,0
+701b0a90a2d2605fc2617204ee215510407ec145,1,chore(openspec): archive adapt-windows-integration-pr9 (superseded),,,0
+00c5f4d4dba9dfef27d58c5259e8bf6cd07fdf15,1,chore(openspec): archive harvest-bootstrap-survivor-fixes as superseded,,,0
+66981a6c71337a796293f5151e2abcebac6a4b4a,1,fix(doctor): split pi/openspec into (library) + (CLI on PATH) rows,,,0
+7a7a4e139ffe8c015de38832cd599a9a49cb7819,1,fix(doctor): API key check recognises OAuth credentials in auth.json,,,0
+d1de3dc43c666dd5f154cece5c0315c9c39af140,1,"openspec: add design, specs, tasks for enable-rpc-keeper-by-default",,,0
+66ba355da013372be6b3db804f593383928098e3,1,docs(bootstrap): distinguish starter from invocation surface; propose bundleImmutable health flag,,,0
+a0aef427b9878541455ccc0d18e78c507df314f3,1,openspec: add embed-git-bash-on-windows change proposal,,,0
+af0bb8a2067af47174662b9c5524ac422802800e,1,openspec: draft bump-pi-compat-to-0.75,,,0
+2439d84586872f7f20c772e848938eeb856874fd,1,openspec: draft fix-doctor-stale-managed-install-check,,,0
+d1ab8a90fc5e118017bc2dcd2a06c6286e1c2720,1,openspec: add-tunnel-diagnostic-checks,,,0
+5bcae035bbe9aedae9ae76b819b6dabd79bc115f,1,openspec: add-extension-ui-a11y-baseline,,,0
+4e6124dab7a1d74263f8d33b62c1da2559eac389,1,openspec: add-extension-ui-action-result-contract,,,0
+e636521573b6244f9ddbdc2df2c6ab1c4641ac43,1,openspec: add-extension-ui-module-lifecycle,,,0
+a9f17f61bfa47f699f24b890c978e297d59678e9,1,openspec: add-extension-ui-safety-bounds,,,0
+5d1089feae2dd20a9185950a33c2f2f5386806b1,1,openspec: restore-windows-nsis-installer,,,0
+bba7e6cc9896a0e3b24c8e158a5cc86181d0de9a,1,"feat(tighten-process-list-ux): exclude self-spawned PIDs, 5s scan cadence on Unix, stable session-card row floor",,,0
+fe6f2cba2d25f22ce016f8551770f4a5e527c4a7,1,openspec: tighten-process-list-ux,,,0
+77ad92241d946f1f58bab11769b416676b918705,1,feat(chat-input): gate history nav on empty input + force-history modifier,,,0
+fa117b311184fc5c5c2b5de81f8d4c739cded178,1,csakany.robert@gmail.com,packages/client/src/components/SessionCard.tsx;packages/client/src/components/SessionList.tsx,,0
+3b5ecd944e42b817ee885bfdfb959b634f15440a,1,"fix(doctor): retire stale Managed-install check, fold into legacy advisory",,,0
+ee85c576e4b08218cfd0500a729b4ba02d58ac3c,1,docs(file-index): annotate doctor-core / legacy-managed-dir / electron-doctor for fix-doctor-stale-managed-install-check,,,0
+3ab27816a20be806191e15230b6283c3085f5a9a,1,openspec: archive fix-doctor-stale-managed-install-check,,,0
+d5ed2cb806e38151e5143c84dfe4dc13601e9355,1,openspec: propose configurable-chat-display,,,0
+34688753ced63c0c88e2312560603201815de74d,1,openspec: propose fix-editor-settings-persistence + add-editor-keeper-sidecar,,,0
+aabc296710f8b091198968bb8b7ed163977237cb,1,openspec: propose openspec-worktree-spawn-button + session-card-plus-session-button,,,0
+c905f0d0983e31458643d336f6fcf2e4289d68f3,1,openspec: archive bump-pi-compat-to-0-75 + queue 0-76 + restore-pi-version-skew-surface,,,0
+8f6b2d79600af097e94a2236420299076e5af1d7,1,ship-browser-skill-and-electron-cdp,,packages/extension/.pi/skills/browser/references/web.md,0
+deda667ebea00fc20ee9c3dd7a8ce095a1e6112e,1,"chore(compat): land pi 0.75 floor (engines 22.19, node-guard, lint test, manifests)",,,0
+3542045d14f264c27eab561e45b9cc231fec3be6,1,docs(openspec): correct dead-surface smoke in bump-pi-compat-to-0-76,,,0
+5af6fe65566b55ddb5275af40b1c6d0239529831,1,openspec(worktree-spawn-button): extend with orphan-path detection + cleanup,,,0
+1fd0d5b37b76ab0a451d86e1ee5838d367432152,1,openspec: propose gate-publish-on-smoke-and-tests,,,0
+718705dc17c6241285478dacb47f0e5894ed5508,1,openspec: propose add-hyperframes-skills + add-release-video-pipeline,,,0
+d5e479557b43a32f12deba646f9653b04756a60d,1,jj adopt git-worktree patterns,,,0
+cab699c260c6c8e935acea6a93a932324963763d,1,regenerate package-lock.json for pi-coding-agent 0.75.5,,,0
+694a4c44b1f1f3cf775d96df2c6f796e78ddc620,1,openspec: archive extension-ui-system + extract-flows-as-plugin,,,0
+1f7bec85975135322d386b4885ea4bbc8af0a1ec,1,docs(openspec): two coupled tool-registry proposals,,openspec/changes/register-bash-and-tool-install-help/design.md;openspec/changes/register-bash-and-tool-install-help/proposal.md;openspec/changes/register-bash-and-tool-install-help/specs/tool-registry/spec.md;openspec/changes/register-bash-and-tool-install-help/tasks.md,0
+43a730368a69ec0734f11b6d93350dc1e1e99485,1,fix(tool-registry): resolve node/npm/npx under Electron + fix bare-import for export-only-import packages,,,0
+d3ae6c07a3273cd8b6a367152d5c29fce119d2a1,1,"fix(rpc-keeper): resolve pi via ToolRegistry, forward absolute argv to keeper",,,0
+70f0bf17b8657188baf1e1103975b5153cadd937,1,fix(dashboard-source): re-stamp source on every register via PI_DASHBOARD_SPAWN_TOKEN,,,0
+d782965421f8de51fbcf476910c664689c7870ba,1,fix(tunnel): cache zrok absolute path so GUI-launched servers can spawn it,,,0
+fb3ac05c83c5ac2b0d552bd3edca1e35695fabea,1,openspec: fix-bridge-hasui-for-headless-rpc proposal,,,0
+301fb5276b82f32bac22c37df3eb7d55989b0cd8,1,openspec(groups): assign electrun-execution to server-launch-smoke-suite + fix-node-resolution-under-electron,,,0
+14329f2b76d27de0a33b143739500d79e396576e,1,openspec: archive fix-rpc-keeper-pi-resolution,,,0
+6e36f4227629a98a45eb6a59219ad066d65ea73e,1,openspec: archive fix-node-resolution-under-electron,,,0
+5a63302bd1f761b78846edf7e132bd108dce26b8,1,openspec(enable-rpc-keeper-by-default): incorporate recent changes,,,0
+8c90af01c1b712485fccf02b95a21d851f8660e7,1,fix(bridge): flip ctx.hasUI=true in dashboard-spawned RPC sessions,,,0
+2962527c5f82a773766eb14377a7ad6d08c9da8e,1,openspec: archive add-tunnel-diagnostic-checks,,,0
+8667f9690f58ab5203add6b77b707dd2c099fc21,1,docs(proposal/fix-dashboard-spawn-correlation-by-token): rescope post-5a31daa6,,,0
+30af58251dedf3bf69e7b0bfeec5646684c0ca56,1,chore(groups): move electron-platform-extraction to electrun-execution,,,0
+9c5757288f64a4a26779bcc4e6ccd2c91f5fa221,1,docs(agents): move Key Files index into per-area splits,,,0
+8642d3e96add84906dcbedbbab34711b697e4e8c,1,docs(agents): add Rule 0 — AGENTS.md never carries per-file index,,,0
+c7041e9fb8e31a7ab2b167bd42bf7f5a5833c63a,1,"docs(agents): rewrite Rule 1 to cover split-row schema, not AGENTS.md rows",,,0
+5a1ca3a14e2f283ad4d6945e111a083d132eebfd,1,docs: drop 4 stale top-level files,,,0
+4b5c9da5181a656a5f172b4cc0e7cb0567543600,1,docs(faq): note worktree find / escalation in openspec-archive skill,,,0
+e6580b1e817e95a5509fff235d0f8cf306f5cc88,1,fix: preserve bound port across restart and Vite dev proxy,,,0
+a0c7ca4749e457894c14af15895e657de6b42784,1,feat(server): enable RPC keeper sidecar by default for headless spawns (#47),,,0
+e08c7e6ac413af4c8d01be0e8c152a6efd44dd45,1,feat(server): gate .meta.json source stamp on strong signal + add cleanup script,,,0
+19beee1057a16ae31d307734466d129dce47913b,1,docs(proposal/fix-dashboard-spawn-correlation-by-token): mark verification tasks done,,,0
+e15004c3e2ca22a92f0c5aeaf2672f22af9151dd,1,"feat(subagents-plugin): declare dependsOn: [""roles""] + inline disclaimer",,,0
+deef0c8f59823cbeed6fbcf35cfe77cc86332c77,1,fix(extension): apply config.defaultModel to new sessions,,,0
+f359fef3375339faf3e25781c983b8f9f7b05761,1,fix(release): add 5 plugin packages to publish.yml allowlist + contract test,,,0
+dfebceb624516d6c84357a18c9e6035c4fbbaa5e,1,feat(recommended): point pi-dashboard-subagents at the npm-scoped name,,,0
+8b99c01e738c91ff5e5dd0609b8cae569581eef4,1,fix(ci): make electron-icon-builder optional to unblock Windows install,,,0
+60950bd2c3e801a8587c43f103d760b4fc33cbcd,1,feat(model-resolve): adopt roles ownership + cold-start fallback,,,0
+838d19abba6dd518826bfd26c27f1c2f53a38ada,1,docs(openspec): archive fix-model-resolve-cold-start + sync spec,,,0
+6dd8f479696e9fc903347a87993f19d000c15a17,1,feat(mid-turn-queue): rework — bridge-owned follow-up buffer with mutation,,docs/file-index-client.md,0
+b03d6fa9f1f617e0157a35ac97f14b93e0886642,1,feat(banner): unify status banner + terminal limit auto-stop,,,0
+e3447480bb367e3e2a6d7a661b1e4a954d6ae556,1,docs(openspec): sync dashboard-roles-ownership main spec,,,0
+f37171a43a15ad030035c8438775d4ef85e5ad16,1,fix(deps): install @earendil-works/pi-ai at top level for CI test resolution,,,0
+43bb3de43b16cded877b38ed4c3b24eb59f17bf0,1,chore(openspec): archive show-full-tool-call-args (#51),,,0
+0f32ca48a4c5decc64d830217949bce75b28907d,1,Redesign session card and composer (#50),packages/client/src/components/SessionCard.tsx,openspec/changes/redesign-session-card-and-composer/proposal.md;openspec/changes/redesign-session-card-and-composer/tasks.md,1
+ee23af04ac521dcb8686abc354df2bdf1207af8c,1,chore(openspec): archive redesign-session-card-and-composer,openspec/specs/session-card-selection/spec.md,openspec/changes/archive/2026-05-30-redesign-session-card-and-composer/proposal.md;openspec/changes/archive/2026-05-30-redesign-session-card-and-composer/tasks.md;openspec/changes/redesign-session-card-and-composer/proposal.md;openspec/changes/redesign-session-card-and-composer/tasks.md,1
+4264ac2a075db5d9366371260e9bbba8cc30cd1c,1,feat(worktree-spawn): harden worktree spawn with bootstrap + global error toast (#52),,,0
+27e14388589d4dab8be57a8d4ea96f7102d6ec3f,1,feat(client): split PROCESS subcard into activity bar + drawer (#53),packages/client/src/components/SessionCard.tsx;packages/client/src/components/SessionList.tsx,,0
+47c5d7d4c43130c129fec52e5829417c52d6de31,1,feat(worktree): add per-change ⑂+ spawn button + gitWorktreeEnabled c… (#46),packages/client/src/components/SessionList.tsx,docs/file-index-client.md,0
+f9b92213156ef2d3dc47c2a8b7beb57b508baed7,1,openspec: archive openspec-worktree-spawn-button (2026-05-30) [ci skip],,,0
+4177e462be4d69e1bd2c4fe1580c6ea49fdb912d,1,fix(openspec): push-trigger UI refresh on tasks.md edits (≤1s) (#57),,,0
+389881afc524915d656fc18cb9f97d0475b344af,1,feat(editor): keeper sidecar — editors survive dashboard restart (#56),,,0
+6ecd56f5a20df249f7771a33a6df980219b3c10d,1,"fix(worktree-close): wire onRemoved, auto-force on dirty, log remove calls",,,0
+33ccb076aa9dcb692271405fa2b9491b2992b654,1,"fix(kraken-brain): clamp spark radius, retry brain load, silence willReadFrequently warning",,,0
+c62ecb07979af53efc8b9931af99fbec02f38db4,1,docs(openspec): propose fix for /session/:id/diff route on desktop,,,0
+47a36927e5d7b8d8ddffc910f137967915adb0a1,1,Bump piCompatibility floor 0.75 → 0.78 + rewrite Electron Docker tests for bundle-only flow (#58),,,0
+1a6f2beb064264689bf100f8f79233a24020fe87,1,openspec: archive bump-pi-compat-to-0-78 + superseded bump-pi-compat-to-0-76,,,0
+c0e455cac3d70a9e37d9e6f1e1f9e808c433555e,1,configurable-chat-display: global + per-session chat-view preferences (#45),packages/client/src/components/SessionCard.tsx,docs/file-index-client.md,0
+e015d1174127050b6404221c91ca8bc0ade06a3d,1,openspec(propose): fix-keeper-kill-escalation (#54),,,0
+2ad1a1f30714f25c2392acfe8d24ab3cbe8ce5a4,1,openspec: archive fix-keeper-kill-escalation + heal headless-spawn main spec (#60),,,0
+e75859e274c532387b2022816c5c232cc06a0d9d,1,fix(client): /session/:id/diff route now renders FileDiffView on desktop (#59),,,0
+9be8a3faa1ffc11777a87f161d0e7e28ba03a060,1,openspec: archive fix-changed-files-desktop-route + sync file-diff-view delta (#61),,,0
+e4660eb3b99e245aed829b4d782187a4736925f7,1,fix: remove -i flag from whichViaLoginShell to prevent SIGTSTP,,,0
+536c0b44ec43bb438d6897b31269b060349b4d7f,1,docs+test(login-shell): lock no-interactive-shell invariant (-lc only),,,0
+568b5121100c5baaf48740faa1d1d5e23c8b1d33,2,Merge pull request #49 from tpatzig/fix/login-shell-sigtstp,,,0
+1da988975814ca3254c1a8305f0208260674b0c4,1,skills: install CodeRabbit autofix + code-review as pi skills [ci skip],,,0
+3796c28c04d35ba02e373dc0215683d358a8b714,2,Merge pull request #62 from BlackBeltTechnology/skills/coderabbit-adopt,,,0
+90751ee5a5541bc07b386038f2257786ada2f509,1,docs: regenerate dark-theme screenshots + cover [ci skip],,,0
+0f97247f27c0415e1e0a30d14672d29ffb776250,2,Merge pull request #63 from BlackBeltTechnology/docs/refresh-screenshots,,,0
+d078ec25f89570fda26e08fb5c8a83af537981ce,1,docs(openspec): add render-file-previews change proposal,,,0
+b18f3db778d1274242ea7a817169758244bad5db,1,docs(openspec): add linkify-tool-output change proposal,,,0
+c49ceeaa4c377de4b97dc8a4748bc9a3ad393809,1,docs(openspec): add auto-fill-branch-from-proposal-in-worktree-dialog change proposal,,,0
+38ea8d55b2962df18e626213c48eeb8112e9d5f9,1,ci: gate publish on smoke + tests; split prepare into resolve + tag-and-push (#43),,,0
+c5e58e9bebcc599c2d65ed6d0f1d33b56b05bdd3,1,docs(openspec): add pi-image-fit-extension proposal [ci skip],,,0
+deceebc2ab1160dde86d8cb581a5f58377096039,1,feat(image-fit-extension): scaffold package + core hook implementation [ci skip],,,0
+b934214a674bf56d9bc5cc2824382f2572a4b99e,1,fix(server): persist worktree/jj parentage for cold-start session grouping,,,0
+bd146d1b25485d1ce9a0f3b3d317eb0ad10e60f0,1,chore(openspec): archive fix-cold-start-worktree-session-grouping + sync main specs [ci skip],,,0
+6dcd1f0fdb67d6b1fa276ee7a791cdb1430d16a6,1,feat(image-fit-extension): docs + publish wiring + cache sanitize fix [ci skip],,,0
+c8addb18c012df9cb498f31a934cde8419e05bbc,1,qa(image-fit-extension): add cross-platform install + dep-tree smoke test [ci skip],,,0
+7d7c31bfc79365d039734d791f6d37a0b37e6ed2,1,fix(image-fit-extension): lint errors blocking CI on develop,,,0
+b8c1899dad048566f6b71d3142a7b88da95e4401,2,Merge pull request #66 from BlackBeltTechnology/os/pi-image-fit-extension,,,0
+2ea34b2d87e9e6c4ee9ca705eefceee4bc264c2e,1,render-file-previews: inline + overlay preview cards for files and URLs (#65),,docs/file-index-client.md;packages/client/src/components/__tests__/CommandInput-view.test.tsx,0
+d0d7dd57d67805270cae712ce2082d77b0fffbaf,1,feat(client): unify tool-renderer code/diff font-size to 12px (#64),,,0
+b0086b9decd08571cbe338ef829f9529b930f23c,1,feat(worktree-dialog): react to attachProposal prop changes (#67),,,0
+0e440b8efa5294ac0d942dba267b5b69e3a98ad9,1,feat(client): linkify URLs and file refs in tool output (#68),,docs/file-index-client.md;packages/client/src/components/FilePreviewOverlay.tsx,0
+c94cb06b2e2a149d0f087a6682a3ccd2c62935cb,1,chore(openspec): archive 5 completed changes + sync main specs [ci skip],,,0
+115bcacea6e4343c3279afc19f9ce5bd32c9ccdc,1,feat(client): derive content-header context usage like session card,,,0
+8671e599e44c4c8f9ea6f834d771312f5e3f14a6,1,feat(session-card): persist background-processes drawer collapse per session,packages/client/src/components/SessionCard.tsx;packages/client/src/components/SessionList.tsx,,0
+7ac0b148983de9a2dfa12adb9e3fcb3bbd88d85c,1,feat(client): gate context-usage bar independently from token stats bar,,,0
+fee6ef86c348f3b51f2833622d2e1939a259ecc2,1,chore(openspec): archive redesign-process-list-activity-bar,,,0
+383563acaf2a990d1ac2a8a082a319d30323410f,1,docs(openspec): add add-ctx-tool-renderer change proposal,,,0
+5be43f50719a7e35f28bb30a5e62222c4333ce35,1,docs(openspec): add relocate-view-menu-to-status-bar change proposal,,,0
+0c82563d06069108b4ea51ea585d4072e1c09d5c,1,chore(openspec): archive persist-process-drawer-collapse,,,0
+5ebd3cbe78ddad669250f9df7615f3f1e2f3eaf3,1,docs(openspec): add classify-process-list-entries change proposal,,,0

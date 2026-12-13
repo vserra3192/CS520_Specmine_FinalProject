@@ -1,0 +1,14 @@
+{
+  "review_id": "S12",
+  "file_url_sha16": "7e724dd8e2a6a6dc",
+  "text_sha256": "28a1c4667cf6edaf8ecf49e58d1a68758a82a0d0aadb451bfa30e0abd20d9586",
+  "repository": "BlackBeltTechnology/pi-agent-dashboard",
+  "branch": "develop",
+  "pinned_branch_tip": "d576f80271b40fc1b78fd68197b0e2f33018eab9",
+  "pre_code_proposal": "2f83e72303299e67e11093ab1a7fab552cec0988",
+  "delivery": "b66889aaa8e11ca528f2779e6c91c78eb63f8eaf",
+  "cutoff": "5ebd3cbe78ddad669250f9df7615f3f1e2f3eaf3",
+  "start_exclusive": "2026-05-03T22:54:54Z",
+  "end_inclusive": "2026-06-02T22:54:54Z",
+  "outcome_review": "Codex, December 13, 2026; human outcome adjudication pending"
+}

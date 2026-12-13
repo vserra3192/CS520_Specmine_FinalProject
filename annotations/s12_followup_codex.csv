@@ -1,0 +1,50 @@
+record,classification,event_id,reason
+090a03571e3ab9890a69dc573c8aecd78bd9d540,B,,Adds a banner for failed process spawns.
+1457005d73a86fcb564f6960511fc7460a80fbec,B,,Wires plugin-registered UI slots into the client shell.
+c424949b4d8593eb64b3932464c2d8f5bf55267a,B,,Proposes deep links for overlays and file history.
+7d547af461a2961c9a320373afeb42cabb3d5e2c,B,,Fixes the OpenSpec cold-start poll and pending display.
+66ee82e9155bb737c2daf30abf0c99170c99066f,B,,Fixes folder-terminal height and documents terminal bookmarks.
+2fa373064300da4446fbac69e77a24bdb27291f1,B,,Adds collapsible chat skill cards and edits an index describing chat scrolling.
+779ba0530e8decaf1f388fedb1753e5c32e7b922,B,,Updates Electron bootstrap and changelog text for back navigation on cold links.
+abc70f97398d2d84d45f987c46422d6b9f975302,B,,Displays provider retry and abort state.
+61fe3516873352b9b5090c87c50ae006397d94d4,B,,Groups OpenSpec changes for display in the sidebar.
+f11686d648a79ea792e17050f7ef5e565093cd83,B,,Adds lifecycle icons to linked-session pills.
+4b09825b89d0e1fea99dcf332a6c4e25883cabe1,B,,Redesigns subcards and folder drag handles. The selected-card scroll effect and addressing persist.
+36f9e9941638d9fdf432d23b194cde800d013d78,B,,Displays status and selection on linked-session pills in the OpenSpec view.
+03561d10a9fcc9a2c61fbd2885718c806ad86b92,B,,Restores an icon import and adds a rendering error boundary.
+1ace4bc5ea6dcccb06c85dfb5cad23373cc2d9e8,B,,Adds a status rail and icon chip to the card gutter.
+158019ab6d781e2a0fb642eafb02a9a5992d7262,B,,Archives an obsolete proposal for linking a session card to an attached change.
+1b3d7b727d03320c2ca2660d5db884422a1da510,B,,Suppresses the empty FLOWS subcard.
+5514c385fc5808b547e5f7096968246adcd26522,B,,Hides empty OpenSpec and memory subcards.
+35adf3e1daa524b1da8e0b4f59613e447edf4b87,B,,Moves the searchable selection dialog between packages. Its scroll call targets dialog options.
+f6b562316888a1d12a0094108c1c8e78a4d1681b,B,,Moves flow UI into its plugin.
+1e35cc2f6a057c98f9d35b362333b4d6d3e44350,B,,Adds a FLOWS subcard through a plugin slot.
+f5af680e4bfc8d2e253cceafde98c9819ace65de,B,,Archives the URL-routed overlay design and tests.
+1ab447d658877a79125b0b938030cfabfb9df82e,B,,Changes overlay URL history and back navigation.
+d8763fe08cc4f5602dddc89af3a27022c3b0e2da,B,,Removes stale architectural documentation about desktop back navigation.
+32612c229536ed7ad4e967ae214c7f5cda87a04f,B,,Adds a badge for queued mid-turn prompts.
+d071436a058be37120fab2b7951d5a6264ad159b,B,,Adds named workspace containers for folders. The original selection-trigger rules remain in place.
+0c5735d179a5f9331370cc6efa2fa8dedbfd0369,B,,Adds workspace rename and folder pin controls.
+0375da1bb1a75093f9a389f61f239960de18d0ee,B,,Displays steering and follow-up queue depth.
+e7f1e4bc0ab99ecd8378daec98ab24abcbc5789c,B,,Routes flow-agent popout overlays from a deep link.
+08564c237ba949ba84824c140325c594a0a5e712,B,,Changes scrolling in the Flow Architect log and the SessionCard prompt indicator. Neither hunk changes selected-card scrolling.
+9d3edad663e5abcc9d2c0fb03bc2cb79016e0fd4,B,,Adds a scrolling progress log to an Electron wizard.
+057a3e0a6d8ad3a5b61c56f209b4552b687c6327,B,,Integrates the wizard change. The matching lines concern the progress log and recovery routes.
+fa117b311184fc5c5c2b5de81f8d4c739cded178,B,,Adds CwdGonePill to the session card. The diff identifies the purpose omitted by its commit title.
+8f6b2d79600af097e94a2236420299076e5af1d7,B,,Adds browser skill documentation including a generic scroll-into-view command.
+1f7bec85975135322d386b4885ea4bbc8af0a1ec,B,,Proposes linking tool installation help from a chat error.
+6dd8f479696e9fc903347a87993f19d000c15a17,B,,Updates mid-turn queue behavior and documentation about chat scroll locking.
+0f32ca48a4c5decc64d830217949bce75b28907d,B,,Introduces an animated visual indicator on the selected card under a separate redesign proposal.
+ee23af04ac521dcb8686abc354df2bdf1207af8c,B,,Archives the redesign and syncs the new visual-indicator requirement to the living spec.
+27e14388589d4dab8be57a8d4ea96f7102d6ec3f,B,,Reworks the background process subcard into an activity bar and drawer.
+47c5d7d4c43130c129fec52e5829417c52d6de31,B,,Adds a worktree spawn control. The file index repeats the existing auto-scroll description.
+c0e455cac3d70a9e37d9e6f1e1f9e808c433555e,B,,Adds per-session chat display preferences and updates descriptions of the chat view.
+2ea34b2d87e9e6c4ee9ca705eefceee4bc264c2e,B,,Adds file previews in chat and updates the file index.
+0e440b8efa5294ac0d942dba267b5b69e3a98ad9,B,,Scrolls to a selected line in a file-preview overlay.
+8671e599e44c4c8f9ea6f834d771312f5e3f14a6,B,,Persists the open state of the process drawer on a card.
+https://github.com/BlackBeltTechnology/pi-agent-dashboard/issues/32,B,,Solicits design feedback for external plugins and UI slots.
+https://github.com/BlackBeltTechnology/pi-agent-dashboard/pull/50,B,,Introduces an animated visual indicator on the selected card under a separate redesign proposal.
+https://github.com/BlackBeltTechnology/pi-agent-dashboard/pull/53,B,,Reworks the background process subcard into an activity bar and drawer.
+https://github.com/BlackBeltTechnology/pi-agent-dashboard/pull/57,B,,Refreshes the OpenSpec change list after task file updates.
+https://github.com/BlackBeltTechnology/pi-agent-dashboard/pull/63,B,,"Regenerates dark-theme screenshots, including the session list."
+https://github.com/BlackBeltTechnology/pi-agent-dashboard/pull/70,B,,Persists the open state of the process drawer on a card.

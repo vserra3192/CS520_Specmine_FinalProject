@@ -1,8 +1,8 @@
 # Specification quality and downstream corrections in SpecMine
 
-CS 520 final project · Victor Serra, Rayan Oukani and Ayman Blanco · December 10, 2026
+CS 520 final project · Victor Serra, Rayan Oukani and Ayman Blanco · December 13, 2026
 
-We asked whether higher-quality specifications are associated with fewer specification-related follow-up fixes (RQ1), and which specification characteristics are associated with better downstream outcomes (RQ2). We graded 20 specifications across 18 repositories. Two cases had a verified pre-code text, a frozen score and a completed 30-day public follow-up screen. Both screens found zero confirmed specification-related corrections. The lower-scoring case had three events with unresolved attribution. A third case illustrates why a shipped feature can still lack a valid start date for the scored scope. These observations leave both associations undetermined. [Case data](../results/pilot_reviews/historical_case_results.csv)
+We asked whether higher-quality specifications are associated with fewer specification-related follow-up fixes (RQ1), and which specification characteristics are associated with better downstream outcomes (RQ2). We graded 20 specifications across 18 repositories. S02 and S05 have team-reviewed outcomes. A third case, S12, has a Codex-reviewed outcome pending human adjudication. All three 30-day screens found zero confirmed specification-related corrections. S02 had three ambiguous events. Neither research question is settled. [Case data](../results/pilot_reviews/historical_case_results.csv)
 
 ## Study design and grading
 
@@ -51,6 +51,7 @@ For each historical case we checked the specification text against the frozen re
 |---|---:|---|---:|---:|---|
 | S02 · Windows stream-stall diagnostics | 5/10 | Apr 24 11:56:26 – May 24 11:56:26, main | 0 | 3 | Targeted screen. Attribution and completeness remain uncertain. |
 | S05 · Mail transport selection | 8/10 | Jun 9 16:45:49 – Jul 9 16:45:49, develop | 0 | 0 | Broader public integration screen. Prior outcome exposure limits the quality score to descriptive use. |
+| S12 · Selected-card auto-scroll | 10/10 | May 3 22:54:54 – Jun 2 22:54:54, develop | 0 | 0 | Codex outcome review. [Evidence and decisions](s12-followup-review.md) |
 | S17 · Usage dashboard | 7/10 | No eligible full-scope window | — | — | The dashboard shipped, but the scored windowing and filtering behavior lacked a verified full delivery. |
 
 **S02.** PR 408 delivered diagnostic code and tests to a version branch. PR 418 integrated the same tree into main. Ayman reviewed the eight commits touching the diagnostic source and tests, screened specification changes and searched paths and subjects across the 987-commit range. His signed, AI-assisted register includes ten coded commits: six B and four C. Two C commits concern the same extension from Claude to other engines. The other events concern a backend fix for the same visible symptom and a change to when tool output should suppress an upstream-pending warning. The evidence leaves attribution to the baseline text unresolved in each case. The screen did not exhaustively cover the Rust backend or public issue and PR discussions. [Baseline](../results/pilot_audit/s02_baseline_check.json) · [Signed review](../annotations/s02_followup_ayman_notes.md) · [Commit decisions](../annotations/s02_followup_review_ayman.csv)
@@ -61,11 +62,9 @@ For each historical case we checked the specification text against the frozen re
 
 ## Research questions and limitations
 
-**RQ1.** The two screened specifications differ in score, but their confirmed correction counts are both zero. Spearman’s correlation is undefined because the observed outcome has no variation. As a sensitivity check, classifying only S02’s backend event as A gives one observed correction for S02 versus zero for S05. Counting all three ambiguous events gives three versus zero. These are alternative interpretations of the reviewed events. They do not bound how many corrections the screen might have missed. An association between quality and fewer corrections remains undetermined.
+**RQ1.** Scores were 5, 8 and 10 for S02, S05 and S12. All three confirmed counts were zero, leaving Spearman’s correlation undefined. Counting S02’s backend stall gives (1, 0, 0). Counting all three of its ambiguous events gives (3, 0, 0). The cases differ in task and search coverage. The two team-reviewed cases alone likewise leave the association open.
 
-**RQ2.** In rubric order (scope, acceptance criteria, clarity, references, verification), S02 scored 1/1/1/1/1 and S05 scored 2/1/1/2/2. Scope, references and verification therefore move together in the only observed contrast. Acceptance criteria and clarity have identical scores across that contrast. These data cannot identify a characteristic associated with fewer corrections. Across all 20 pilot texts, eight earned full credit for acceptance criteria and twelve for clarity. Those frequencies describe the sample’s writing, independent of follow-up outcomes. [All dimension scores](../annotations/pilot_consensus_v1.0.csv)
-
-The 20 specifications were selected for calibration, and only two supported a follow-up screen. They represent different tasks, repositories and integration branches. Both windows span 30 days, but their searches cover different evidence. Private discussions and unrecorded developer intent also limit attribution. AI assistance, unresolved reviewer blinding and S05’s documented exposure limit interpretation of scoring agreement. A larger study would need comparable public-history coverage and quality scores locked before outcome review across more repositories.
+**RQ2.** Across the three cases, scope, references and verification each scored (1, 2, 2). Acceptance criteria and clarity each scored (1, 1, 2). The characteristics changed in groups and confirmed corrections did not vary. The comparison cannot identify which characteristic predicts corrections.
 
 ## Reproduction
 

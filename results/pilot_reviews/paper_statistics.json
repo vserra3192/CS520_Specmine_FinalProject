@@ -17,45 +17,54 @@
   "pilot_n": 20,
   "rq1_observed": {
     "correction_ranks": [
-      1.5,
-      1.5
+      2.0,
+      2.0,
+      2.0
     ],
     "corrections": [
+      0,
       0,
       0
     ],
     "rho": null,
     "score_ranks": [
       1.0,
-      2.0
+      2.0,
+      3.0
     ],
     "scores": [
       5,
-      8
+      8,
+      10
     ],
     "status": "undefined: insufficient rank variation"
   },
   "screened_case_order": [
     "S02",
-    "S05"
+    "S05",
+    "S12"
   ],
   "sensitivity_all_reviewed_ambiguous_counted": {
     "correction_ranks": [
-      2.0,
-      1.0
+      3.0,
+      1.5,
+      1.5
     ],
     "corrections": [
       3,
+      0,
       0
     ],
-    "rho": -1.0,
+    "rho": -0.8660254037844387,
     "score_ranks": [
       1.0,
-      2.0
+      2.0,
+      3.0
     ],
     "scores": [
       5,
-      8
+      8,
+      10
     ],
     "status": "defined"
   }

@@ -18,10 +18,10 @@ details{max-width:12.8in;background:white;margin:0 auto 16px;padding:10px 24px;c
 <section class="slide cover">
 <p class="band">CS 520 &nbsp; / &nbsp; MSR 2027 Mining Challenge</p>
 <h1>Do clearer specifications<br>lead to fewer fixes?</h1>
-<p class="summary">Of 20 SpecMine specifications we scored, two had follow-up screens, and neither screen confirmed a specification-related correction.</p>
+<p class="summary">Of 20 SpecMine specifications we scored, three had 30-day follow-up reviews. All three found zero confirmed specification-related corrections.</p>
 <p class="authors">Victor Serra, Rayan Oukani and Ayman Blanco<br><i>December 2026</i></p>
 </section>
-<details><summary>Rehearsal cue · Rayan · 0:00–0:35</summary><p>Why would a team spend time improving a spec? One plausible payoff is fewer later corrections. Our first question was whether higher total scores track fewer fixes. Our second was whether particular parts of a specification matter more than others. Introduce SpecMine as the source and distinguish the 20 scored texts from the two cases in which follow-up could be studied.</p></details>
+<details><summary>Rehearsal cue · Rayan · 0:00–0:35</summary><p>Why would a team spend time improving a spec? One plausible payoff is fewer later corrections. Our first question was whether higher total scores track fewer fixes. Our second was whether particular parts of a specification matter more than others. Introduce SpecMine as the source and distinguish the 20 scored texts from the three completed screens, including the Codex review of S12.</p></details>
 
 <section class="slide"><h2>How we linked a specification to a fix</h2>
 <p class="sub">We asked whether the total score or any one of its five dimensions tracked fewer later corrections.</p>
@@ -41,35 +41,36 @@ details{max-width:12.8in;background:white;margin:0 auto 16px;padding:10px 24px;c
 <p class="foot">Original reviewer worksheets and frozen pilot scores. AI assistance and uncertain blinding limit interpretation of agreement.<span class="page">3</span></p></section>
 <details><summary>Rehearsal cue · Rayan · 1:30–2:20</summary><p>Acceptance criteria describe what must happen. Verification guidance says how a developer could check that it happens. Fourteen specifications had matching five-score profiles. The agreement statistic is descriptive because reviewers used AI and prior exposure is uncertain. Hand over to Ayman for the historical outcomes.</p></details>
 
-<section class="slide"><h2>RQ1: Two screens found zero confirmed fixes</h2>
-<p class="sub">S02 and S05 each had a verified pre-code text and a 30-day public follow-up window.</p>
+<section class="slide"><h2>RQ1: Three screens found zero confirmed fixes</h2>
+<p class="sub">S02 and S05 had team-reviewed outcomes. Codex screened S12 using the same attribution rules.</p>
 <table><thead><tr><th>Case</th><th class="num">Quality / 10</th><th class="num">Confirmed fixes</th><th class="num">Ambiguous events</th></tr></thead><tbody>
 <tr><td>S02 · Stream diagnostics</td><td class="num">5</td><td class="num">0</td><td class="num"><b>3</b></td></tr>
 <tr><td>S05 · Mail transport</td><td class="num">8</td><td class="num">0</td><td class="num">0</td></tr>
-<tr><td>S17 · Usage dashboard</td><td class="num">7</td><td class="num">—</td><td class="num">—</td></tr></tbody></table>
+<tr><td>S12 · Selected-card auto-scroll</td><td class="num">10</td><td class="num">0</td><td class="num">0</td></tr></tbody></table>
 <div class="columns"><div class="part"><h3>One ambiguous S02 event</h3><p>A stream stall recurred. A later fix addressed the backend, while the original spec covered frontend diagnostics.</p></div>
 <div class="part"><h3>Why S17 has no count</h3><p>The dashboard shipped. We found no release that also fulfilled the scored time-window and filtering requirements.</p></div></div>
-<p class="foot">S02, targeted search on main. S05, broader integration screen on develop. A dash means the window was ineligible.<span class="page">4</span></p></section>
-<details><summary>Rehearsal cue · Ayman · 2:20–3:35</summary><p>In S02 ten coded commits gave six unrelated changes and four ambiguous rows. Two rows covered the same engine extension, so the event count is three. Third event: suppressing an upstream-pending warning when tool output was arriving. S05 had a larger public discussion screen. A mailing-service edit implemented encounter notifications under another specification. Its path alone would have pointed to the wrong feature. For S17 the missing count stays missing.</p></details>
+<p class="foot">Search coverage varied by case. S12 awaits human adjudication.<span class="page">4</span></p></section>
+<details><summary>Rehearsal cue · Ayman · 2:20–3:35</summary><p>In S02 ten coded commits gave six unrelated changes and four ambiguous rows. Two rows covered the same engine extension, so the event count is three. Third event: suppressing an upstream-pending warning when tool output was arriving. S05 had a larger public discussion screen. A mailing-service edit implemented encounter notifications under another specification. Its path alone would have pointed to the wrong feature. In S12 a redesign changed the selected card’s appearance. Its scrolling rules stayed intact. S17 had no eligible window.</p></details>
 
 <section class="slide"><h2>What if the ambiguous events count as fixes?</h2>
 <p class="sub">Our sensitivity analysis compares the number of fixes under three ways of counting the same reviewed events.</p>
-<table><thead><tr><th>Counting rule</th><th class="num">S02 (score 5/10)</th><th class="num">S05 (score 8/10)</th></tr></thead><tbody>
-<tr><td>Observed: confirmed fixes only</td><td class="num"><b>0</b></td><td class="num">0</td></tr>
-<tr><td>What if we also count the backend stall?</td><td class="num"><b>1</b></td><td class="num">0</td></tr>
-<tr><td>What if we count all three ambiguous events?</td><td class="num"><b>3</b></td><td class="num">0</td></tr></tbody></table>
-<p class="case-note">The lower-scoring spec has more fixes only if we attribute at least one uncertain event to it. The two cases leave the relationship between quality and later fixes open.</p>
-<p class="foot">S02 and S05 follow-up reviews, 30 days each. The scenarios cover only the events each search found.<span class="page">5</span></p></section>
-<details><summary>Rehearsal cue · Ayman · 3:35–4:45</summary><p>Start with the signed reviews in the first row. The second row asks what would happen if we attributed the recurring stall to S02. A later fix addressed a backend cause, while S02 described frontend diagnostics. We kept that event ambiguous. The last row shows what happens if all three uncertain events count. S05 had no recorded ambiguous events to add. If asked about the midpoint plan, both confirmed counts were zero, which made the planned Spearman correlation undefined. Hand over to Victor for the dimension comparison.</p></details>
+<table><thead><tr><th>Counting rule</th><th class="num">S02 (5/10)</th><th class="num">S05 (8/10)</th><th class="num">S12 (10/10)</th></tr></thead><tbody>
+<tr><td>Observed: confirmed fixes only</td><td class="num"><b>0</b></td><td class="num">0</td><td class="num">0</td></tr>
+<tr><td>What if we also count the backend stall?</td><td class="num"><b>1</b></td><td class="num">0</td><td class="num">0</td></tr>
+<tr><td>What if we count all three ambiguous events?</td><td class="num"><b>3</b></td><td class="num">0</td><td class="num">0</td></tr></tbody></table>
+<p class="case-note">The lower-scoring spec has more fixes only if we attribute at least one uncertain event to it. The three cases leave the relationship between quality and later fixes open.</p>
+<p class="foot">Three follow-up reviews, 30 days each. The scenarios cover only the events each search found.<span class="page">5</span></p></section>
+<details><summary>Rehearsal cue · Ayman · 3:35–4:45</summary><p>Start with the signed reviews in the first row. The second row asks what would happen if we attributed the recurring stall to S02. A later fix addressed a backend cause, while S02 described frontend diagnostics. We kept that event ambiguous. The last row shows what happens if all three uncertain events count. Neither S05 nor S12 had recorded ambiguous events to add. If asked about the midpoint plan, all confirmed counts were zero, which made the planned Spearman correlation undefined. Hand over to Victor for the dimension comparison.</p></details>
 
-<section class="slide"><h2>RQ2: Three dimensions changed together</h2>
-<p class="sub">Only one pair of scored profiles had follow-up evidence.</p>
+<section class="slide"><h2>RQ2: The dimensions varied in two groups</h2>
+<p class="sub">All three cases had the same confirmed correction count.</p>
 <table><thead><tr><th>Case</th><th class="num">Scope</th><th class="num">Acceptance</th><th class="num">Clarity</th><th class="num">References</th><th class="num">Verification</th></tr></thead><tbody>
 <tr><td>S02</td><td class="num">1</td><td class="num">1</td><td class="num">1</td><td class="num">1</td><td class="num">1</td></tr>
-<tr><td>S05</td><td class="num"><b>2</b></td><td class="num">1</td><td class="num">1</td><td class="num"><b>2</b></td><td class="num"><b>2</b></td></tr></tbody></table>
-<div class="columns"><div class="part"><h3>What varied</h3><p>S05 gained one point each for scope, references and verification. This comparison cannot separate their contributions.</p></div><div class="part"><h3>What stayed constant</h3><p>Both cases scored one on acceptance and clarity. Neither dimension supplies a contrast with the outcome.</p></div></div>
+<tr><td>S05</td><td class="num"><b>2</b></td><td class="num">1</td><td class="num">1</td><td class="num"><b>2</b></td><td class="num"><b>2</b></td></tr>
+<tr><td>S12</td><td class="num"><b>2</b></td><td class="num"><b>2</b></td><td class="num"><b>2</b></td><td class="num"><b>2</b></td><td class="num"><b>2</b></td></tr></tbody></table>
+<div class="columns"><div class="part"><h3>Scope, references and verification</h3><p>Each scored 1 in S02 and 2 in both S05 and S12.</p></div><div class="part"><h3>Acceptance criteria and clarity</h3><p>Both scored 1 in S02 and S05, and 2 in S12. No dimension tracked a change in confirmed fixes.</p></div></div>
 <p class="foot">Scores use the frozen rubric, with each dimension ranging from 0 to 2.<span class="page">6</span></p></section>
-<details><summary>Rehearsal cue · Victor · 4:45–5:45</summary><p>Point to the three elevated cells in S05. Even if S02 had more confirmed corrections, all three characteristics would change together. The 18 other quality profiles help us describe how specifications are written, but they cannot enter this outcome comparison without reviewed historical windows.</p></details>
+<details><summary>Rehearsal cue · Victor · 4:45–5:45</summary><p>Read the table down each column. S12 scores higher than S05 on acceptance and clarity, but those two dimensions move together, and the outcome stays at zero. We cannot tell which characteristic matters.</p></details>
 
 <section class="slide"><h2>What a larger study would need</h2>
 <p class="sub">The pilot leaves both associations open. It shows where stronger evidence would change the comparison.</p>

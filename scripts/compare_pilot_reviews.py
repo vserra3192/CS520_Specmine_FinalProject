@@ -86,10 +86,37 @@ def historical_case_rows(frozen, s05):
             or len(events["C"]) != s02["ambiguous_public_events"]):
         raise ValueError("S02 event coding disagrees with the window summary")
 
+    s12 = json.loads((ROOT / "annotations/s12_baseline.json").read_bytes())
+    review_dir = ROOT / "results/pilot_reviews"
+    with (review_dir / "s12_history_screen.csv").open(newline="") as f:
+        candidates = {r["commit"] for r in csv.DictReader(f)
+                      if r["feature_paths"] or r["signal_paths"] or r["message_signal"] == "1"}
+    with (review_dir / "s12_public_screen.csv").open(newline="") as f:
+        candidates.update(r["url"] for r in csv.DictReader(f) if r["signals"])
+    with (ROOT / "annotations/s12_followup_codex.csv").open(newline="") as f:
+        decisions = list(csv.DictReader(f))
+    if (not candidates or {r["record"] for r in decisions} != candidates
+            or len(decisions) != len(candidates)):
+        raise ValueError("S12 candidate register and decisions disagree")
+    event_ids = {"A": set(), "C": set()}
+    for r in decisions:
+        label = r["classification"]
+        if label not in {"A", "B", "C"} or not r["reason"].strip():
+            raise ValueError("Invalid S12 decision")
+        if label in event_ids:
+            if not r["event_id"].strip():
+                raise ValueError("Missing distinct S12 event identifier")
+            event_ids[label].add(r["event_id"])
+    if event_ids["A"] & event_ids["C"]:
+        raise ValueError("Conflicting S12 event labels")
+    s12_window = dict(s12, confirmed_public_corrections=len(event_ids["A"]),
+                      ambiguous_public_events=len(event_ids["C"]))
+
     rows = []
     for record, digest, window, status in (
         (s02, s02["baseline_sha256"], s02, "targeted public screen"),
         (s05, s05["text_sha256"], s05, "public integration screen; outcome exposure"),
+        (s12, s12["text_sha256"], s12_window, s12["outcome_review"]),
         (s17, s17["baseline_sha256"], s17["followup"], s17["decision"]),
     ):
         key = record["review_id"]

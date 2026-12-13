@@ -27,7 +27,8 @@ TERMS = re.compile(r"035-multi-provider-mail|#1001\b|multi.provider.mail|resend\
 
 
 class PublicRecords:
-    def __init__(self, cache, fetch):
+    def __init__(self, cache, fetch, repository=REPO):
+        self.repository = repository
         self.cache, self.fetch = cache, fetch
         self.queries = {}
 
@@ -48,7 +49,7 @@ class PublicRecords:
     def search(self, name, query):
         results = []
         for page in range(1, 11):
-            params = {"q": f"repo:{REPO} {query}", "per_page": 100, "page": page}
+            params = {"q": f"repo:{self.repository} {query}", "per_page": 100, "page": page}
             if name == "period-items":
                 params.update(sort="created", order="asc")
             cache_key = name if name == "period-merged" and page == 1 else f"{name}-{page}"
@@ -66,7 +67,7 @@ class PublicRecords:
         previous = ""
         while True:
             query = urlencode(dict(since=start, sort="created", direction="asc", per_page=100, page=page))
-            data = self.read(f"period-{name}-{page}", f"{REPO_API}/{location}/comments?{query}")
+            data = self.read(f"period-{name}-{page}", f"{API}/repos/{self.repository}/{location}/comments?{query}")
             for comment in data:
                 created = comment["created_at"]
                 if created < previous:
