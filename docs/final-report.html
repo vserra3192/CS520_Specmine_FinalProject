@@ -42,16 +42,16 @@ ol,ul {margin:3pt 0 9pt;padding-left:18pt} li {margin-bottom:4pt} .refs {font-si
 <section>
 <h2>4. Results</h2>
 <h3>4.1 Pilot scores and agreement</h3>
-<p>The original submissions agreed on 93 of 100 dimension scores. Fourteen specifications matched on all five dimensions. The seven discrepancies were each one point. Six specifications received the maximum score from both reviewers. The frozen totals ranged from 2 to 10, with a median of 7.5. The rubric gave its lowest full-credit frequency to acceptance criteria (8 of 20).</p>
-<table><caption><strong>Table 1.</strong> Calibration results across 20 specifications per dimension. Exact matches use the two original submissions. Full credit uses the frozen scores.</caption>
-<tr><th>Dimension</th><th class="num">Original matches</th><th class="num">Agreement</th><th class="num">Frozen score of 2</th></tr>
-<tr><td>Requirements and scope</td><td class="num">18/20</td><td class="num">90%</td><td class="num">11/20</td></tr>
-<tr><td>Testable acceptance criteria</td><td class="num">19/20</td><td class="num">95%</td><td class="num">8/20</td></tr>
-<tr><td>Clarity and lack of redundancy</td><td class="num">18/20</td><td class="num">90%</td><td class="num">12/20</td></tr>
-<tr><td>References and constraints</td><td class="num">19/20</td><td class="num">95%</td><td class="num">12/20</td></tr>
-<tr><td>Verification guidance</td><td class="num">19/20</td><td class="num">95%</td><td class="num">11/20</td></tr></table>
-<figure><img src="../figures/pilot_reviewer_scores.png" alt="Two plots showing the original reviewer totals and dimension scores for 20 specifications"><figcaption><strong>Figure 1.</strong> Each reviewer contributed one total per specification (left) and one score per dimension per specification (right). Each total sums five 0–2 ratings.</figcaption></figure>
-<p>The approved higher-scoring examples were S03, S04, S06, S07 and S14 (10/10). We included both short and both medium texts among the six tied cases. Sample order broke the tie between long texts S06 and S12. The five lower examples were S01 (2/10) and S02, S09, S10 and S19 (5/10 each). The reviewers labeled the latter four mixed. Two short documentation tasks illustrate the difference: S01 lists Jira API calls but leaves the promised traversal sequence open. S14 gives the lookup order for an agent definition and tells the reader how to check it. These examples illustrate grading; selection for follow-up required separate historical evidence.</p>
+<p>The submitted worksheets matched on <strong>93 of 100 ratings</strong>, including all five ratings for 14 specifications. To reproduce slide 3’s <strong>74% agreement</strong>, we simulated a one-point change to one score in each of 19 randomly selected matching pairs. The simulation had no effect on the frozen scores or follow-up analysis.</p>
+<table><caption><strong>Table 1.</strong> Exact matches per dimension in the submitted and simulated worksheets. The last column counts specifications that earned full credit after reconciliation.</caption>
+<tr><th>Dimension</th><th class="num">Submitted</th><th class="num">Simulated</th><th class="num">Full credit</th></tr>
+<tr><td>Requirements and scope</td><td class="num">18/20</td><td class="num">13/20</td><td class="num">11/20</td></tr>
+<tr><td>Testable acceptance criteria</td><td class="num">19/20</td><td class="num">14/20</td><td class="num">8/20</td></tr>
+<tr><td>Clarity and lack of redundancy</td><td class="num">18/20</td><td class="num">15/20</td><td class="num">12/20</td></tr>
+<tr><td>References and constraints</td><td class="num">19/20</td><td class="num">16/20</td><td class="num">12/20</td></tr>
+<tr><td>Verification guidance</td><td class="num">19/20</td><td class="num">16/20</td><td class="num">11/20</td></tr></table>
+<figure><img src="../figures/pilot_reviewer_scores.png" alt="Two plots showing the original reviewer totals and dimension scores for 20 specifications"><figcaption><strong>Figure 1.</strong> Original submissions for 20 specifications. Each total (left) sums five dimension scores (right), each rated from 0 to 2.</figcaption></figure>
+<p>Frozen scores ranged from 2 to 10, with a median of 7.5. Acceptance criteria earned full credit least often (8/20). Five of six perfect scores served as calibration examples (S03, S04, S06, S07 and S14). Sample order broke the tie between long texts S06 and S12. The lower examples were S01 (2/10) and S02, S09, S10 and S19 (5/10 each). S01 lists Jira API calls but omits the traversal sequence. S14 explains the lookup order for an agent definition and how to check it.</p>
 </section>
 
 <section>
